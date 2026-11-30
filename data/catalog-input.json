@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sequence": 21,
-  "published_at": "2026-11-23T00:19:54Z",
-  "source_commit": "40e3210e009199e2873efa0fab2331c3cf649038",
+  "sequence": 22,
+  "published_at": "2026-11-30T01:23:52Z",
+  "source_commit": "843d5df1abcfc8f8a983cf2655bd9d8e975fb1ef",
   "min_client_version": "0.0.1",
   "candidates": [
     {
@@ -31,6 +31,28 @@
                     }
                   ],
                   "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/x64/linux/OpenJDK8U-jdk_x64_linux_hotspot_8u514b01.tar.gz"
+                },
+                {
+                  "artifact_id": "java-temurin-8u514b01-linux-aarch64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/aarch64/linux/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz"
+                },
+                {
+                  "artifact_id": "java-temurin-8u514b01-darwin-x64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/x64/mac/OpenJDK8U-jdk_x64_mac_hotspot_8u514b01.tar.gz"
                 }
               ]
             },
@@ -39,28 +61,6 @@
               "selector": "8u512b09-temurin",
               "support_tier": "core",
               "artifacts": [
-                {
-                  "artifact_id": "java-temurin-8u512b09-linux-aarch64",
-                  "archive_type": "tar.gz",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/aarch64/linux/OpenJDK8U-jdk_aarch64_linux_hotspot_8u512b09.tar.gz"
-                },
-                {
-                  "artifact_id": "java-temurin-8u512b09-darwin-x64",
-                  "archive_type": "tar.gz",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/x64/mac/OpenJDK8U-jdk_x64_mac_hotspot_8u512b09.tar.gz"
-                },
                 {
                   "artifact_id": "java-temurin-8u512b09-windows-x64",
                   "archive_type": "zip",
@@ -295,6 +295,17 @@
                   "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/11/jdk/x64/linux/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz"
                 },
                 {
+                  "artifact_id": "java-temurin-11.0.33.1-1-linux-aarch64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/11/jdk/aarch64/linux/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz"
+                },
+                {
                   "artifact_id": "java-temurin-11.0.33.1-1-darwin-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
@@ -323,17 +334,6 @@
               "selector": "11.0.33+10-temurin",
               "support_tier": "core",
               "artifacts": [
-                {
-                  "artifact_id": "java-temurin-11.0.33-10-linux-aarch64",
-                  "archive_type": "tar.gz",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://mirrors.tuna.tsinghua.edu.cn/Adoptium/11/jdk/aarch64/linux/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33_10.tar.gz"
-                },
                 {
                   "artifact_id": "java-temurin-11.0.33-10-windows-x64",
                   "archive_type": "zip",
@@ -407,7 +407,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.0.5%2B8/Alibaba_Dragonwell_Standard_25.0.5.0.5.8_x64_linux-jmods.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-25.0.5.1.6.2-linux-aarch64",
@@ -418,7 +418,7 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.0.5%2B8/Alibaba_Dragonwell_Standard_25.0.5.0.5.8_aarch64_linux-jmods.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_aarch64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-25.0.5.1.6.2-windows-x64",
@@ -429,7 +429,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.0.5%2B8/Alibaba_Dragonwell_Standard_25.0.5.0.5.8_x64_windows-jmods.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_windows.zip"
                 }
               ]
             },
@@ -447,7 +447,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.0.13%2B9/Alibaba_Dragonwell_Standard_21.0.13.0.13.9_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-21.0.13.1.14.2-linux-aarch64",
@@ -458,7 +458,7 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.0.13%2B9/Alibaba_Dragonwell_Standard_21.0.13.0.13.9_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_aarch64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-21.0.13.1.14.2-windows-x64",
@@ -469,7 +469,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.0.13%2B9/Alibaba_Dragonwell_Standard_21.0.13.0.13.9_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_windows.zip"
                 }
               ]
             },
@@ -487,7 +487,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.0.22%2B9-test-dragonwell_standard/Alibaba_Dragonwell_Standard_17.0.21.0.22.9_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-17.0.21.1.22.2-linux-aarch64",
@@ -498,7 +498,7 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.0.22%2B9-test-dragonwell_standard/Alibaba_Dragonwell_Standard_17.0.21.0.22.9_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_aarch64_linux.tar.gz"
                 },
                 {
                   "artifact_id": "java-dragonwell-17.0.21.1.22.2-windows-x64",
@@ -509,7 +509,7 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.0.22%2B9-test-dragonwell_standard/Alibaba_Dragonwell_Standard_17.0.21.0.22.9_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_windows.zip"
                 }
               ]
             },
@@ -560,12 +560,12 @@
           "display_name": "Huawei BiSheng",
           "releases": [
             {
-              "version": "8u512-b11",
-              "selector": "8u512-b11-bisheng",
+              "version": "8u512-b12",
+              "selector": "8u512-b12-bisheng",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "java-bisheng-8u512-b11-linux-x64",
+                  "artifact_id": "java-bisheng-8u512-b12-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -573,10 +573,10 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-8u512-b11-linux-x64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-8u512-b12-linux-x64.tar.gz"
                 },
                 {
-                  "artifact_id": "java-bisheng-8u512-b11-linux-aarch64",
+                  "artifact_id": "java-bisheng-8u512-b12-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -584,17 +584,17 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-8u512-b11-linux-aarch64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-8u512-b12-linux-aarch64.tar.gz"
                 }
               ]
             },
             {
-              "version": "25.0.5-b15",
-              "selector": "25.0.5-b15-bisheng",
+              "version": "25.0.5-b16",
+              "selector": "25.0.5-b16-bisheng",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "java-bisheng-25.0.5-b15-linux-x64",
+                  "artifact_id": "java-bisheng-25.0.5-b16-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -602,10 +602,10 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-25.0.5-b15-linux-x64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-25.0.5-b16-linux-x64.tar.gz"
                 },
                 {
-                  "artifact_id": "java-bisheng-25.0.5-b15-linux-aarch64",
+                  "artifact_id": "java-bisheng-25.0.5-b16-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -613,17 +613,17 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-25.0.5-b15-linux-aarch64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-25.0.5-b16-linux-aarch64.tar.gz"
                 }
               ]
             },
             {
-              "version": "21.0.13-b15",
-              "selector": "21.0.13-b15-bisheng",
+              "version": "21.0.13-b16",
+              "selector": "21.0.13-b16-bisheng",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "java-bisheng-21.0.13-b15-linux-x64",
+                  "artifact_id": "java-bisheng-21.0.13-b16-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -631,10 +631,10 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-21.0.13-b15-linux-x64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-21.0.13-b16-linux-x64.tar.gz"
                 },
                 {
-                  "artifact_id": "java-bisheng-21.0.13-b15-linux-aarch64",
+                  "artifact_id": "java-bisheng-21.0.13-b16-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -642,17 +642,17 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-21.0.13-b15-linux-aarch64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-21.0.13-b16-linux-aarch64.tar.gz"
                 }
               ]
             },
             {
-              "version": "17.0.21-b13",
-              "selector": "17.0.21-b13-bisheng",
+              "version": "17.0.21-b16",
+              "selector": "17.0.21-b16-bisheng",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "java-bisheng-17.0.21-b13-linux-x64",
+                  "artifact_id": "java-bisheng-17.0.21-b16-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -660,10 +660,10 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-17.0.21-b13-linux-x64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-17.0.21-b16-linux-x64.tar.gz"
                 },
                 {
-                  "artifact_id": "java-bisheng-17.0.21-b13-linux-aarch64",
+                  "artifact_id": "java-bisheng-17.0.21-b16-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -671,17 +671,17 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-17.0.21-b13-linux-aarch64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-17.0.21-b16-linux-aarch64.tar.gz"
                 }
               ]
             },
             {
-              "version": "11.0.33-b11",
-              "selector": "11.0.33-b11-bisheng",
+              "version": "11.0.33-b12",
+              "selector": "11.0.33-b12-bisheng",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "java-bisheng-11.0.33-b11-linux-x64",
+                  "artifact_id": "java-bisheng-11.0.33-b12-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -689,10 +689,10 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-11.0.33-b11-linux-x64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-11.0.33-b12-linux-x64.tar.gz"
                 },
                 {
-                  "artifact_id": "java-bisheng-11.0.33-b11-linux-aarch64",
+                  "artifact_id": "java-bisheng-11.0.33-b12-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -700,7 +700,7 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-11.0.33-b11-linux-aarch64.tar.gz"
+                  "url": "https://mirrors.huaweicloud.com/kunpeng/archive/compiler/bisheng_jdk/bisheng-jdk-11.0.33-b12-linux-aarch64.tar.gz"
                 }
               ]
             }
@@ -880,6 +880,79 @@
           "name": "gradle",
           "display_name": "Gradle",
           "releases": [
+            {
+              "version": "9.9.3",
+              "selector": "9.9.3",
+              "support_tier": "core",
+              "artifacts": [
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-linux-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-linux-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-darwin-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-darwin-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-windows-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.3-windows-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip"
+                }
+              ]
+            },
             {
               "version": "9.9.2",
               "selector": "9.9.2",
