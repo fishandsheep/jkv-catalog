@@ -195,7 +195,22 @@ gh api repos/fishandsheep/jkv-catalog/actions/workflows/publish.yml/dispatches \
 
 ## 8. Environment notes
 
-- Local clone had been stale at sequence 19; `git pull` applied (now 23+).
-- `gh` is authenticated with write access to this repo (verified push + dispatch).
-- CNB secrets live only in GitHub Environment `catalog-publication`; never log them.
+- Local clone was stale at sequence 19; now synced to `c4420cb` (sequence 24
+  published).
+- `gh` is authenticated as `fishandsheep` (write access; used for PR #44 and
+  merges).
+- `main` is gated by ruleset `protect-main`: all changes must go through a PR
+  with CI check `test` green (no direct pushes, no bypass, squash allowed).
+  PR attribution matters (`require_extra_approval_for_unattributed_changes`),
+  so keep commit author = pusher.
+- Repo secret `CATALOG_DISCOVERY_TOKEN` (a PAT) exists — the discovery PR and
+  auto-merge chain uses it; its lack of `actions:write` no longer matters
+  because publication is push-triggered.
+- Signing key, `CATALOG_KEY_ID`, and CNB endpoint vars/secrets live in the
+  `catalog-publication` Environment only. The jkv client's public key is
+  injected at its release build time, so signature verification of published
+  bytes can only be done from a released client build; CI verifies bytes and
+  bindings on both endpoints.
+- CNB endpoint verification ran inside the publish workflow (asset hash +
+  size + byte compare) and passed for `catalog-v1-000024`.
 - `.thinkrail/` is tool-local context, gitignored — ignore it.
