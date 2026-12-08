@@ -170,6 +170,14 @@ func run(args []string, stdout, stderr io.Writer) int {
 		}
 		_, _ = stdout.Write(append(out, '\n'))
 		return 0
+	case "merge":
+		return runMerge(args, stdout, stderr)
+	case "check":
+		return runCheck(args, stdout, stderr)
+	case "diff":
+		return runDiff(args, stdout, stderr)
+	case "checksums":
+		return runChecksums(args, stdout, stderr)
 	default:
 		usage(stderr)
 		return 2
@@ -200,4 +208,8 @@ func usage(out io.Writer) {
 	fmt.Fprintln(out, "       catalogctl verify <payload> <envelope> <key-id> <public-key-base64-file>")
 	fmt.Fprintln(out, "       catalogctl discover <candidate> <os> <arch>")
 	fmt.Fprintln(out, "       catalogctl assemble <sequence> <published-at> <source-commit> <output>")
+	fmt.Fprintln(out, "       catalogctl merge <existing.json> <generated.json> <output.json>")
+	fmt.Fprintln(out, "       catalogctl check <snapshot.json> [--prune] [-o out.json] [--report file.md] [--concurrency N]")
+	fmt.Fprintln(out, "       catalogctl diff <old.json> <new.json>")
+	fmt.Fprintln(out, "       catalogctl checksums <snapshot.json> -o <out.json> [--max-file-bytes N] [--max-total-bytes N]")
 }

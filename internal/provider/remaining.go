@@ -5,7 +5,6 @@ import (
 	"encoding/xml"
 	"net/http"
 	"regexp"
-	"sort"
 	"strings"
 )
 
@@ -20,26 +19,30 @@ func (source Groovy) Discover(ctx context.Context, platform Platform) ([]Discove
 	if source.RootURL == "" {
 		source = DefaultGroovy()
 	}
-	client := Maven{HTTP: source.HTTPClient}
-	root, err := client.get(ctx, source.RootURL)
+	fetch := newFetcher(source.HTTPClient, 4)
+	root, err := fetch.get(ctx, source.RootURL)
 	if err != nil {
 		return nil, err
 	}
 	versionRE := regexp.MustCompile(`^[0-9]+(?:\.[0-9]+)+/$`)
-	var out []Discovery
+	var dirs []string
 	for _, dir := range links(root) {
 		version := strings.TrimSuffix(dir, "/")
-		if !versionRE.MatchString(dir) || !stable(version) {
-			continue
+		if versionRE.MatchString(dir) && stable(version) {
+			dirs = append(dirs, dir)
 		}
+	}
+	SortVersionsNewestFirst(dirs)
+	var out []Discovery
+	for _, dir := range dirs {
 		base := resolve(source.RootURL, dir+"distribution/")
-		body, err := client.get(ctx, base)
+		body, err := fetch.get(ctx, base)
 		if err != nil {
 			return nil, err
 		}
-		name := "apache-groovy-binary-" + version + ".zip"
+		name := "apache-groovy-binary-" + strings.TrimSuffix(dir, "/") + ".zip"
 		if strings.Contains(string(body), name) {
-			out = append(out, Discovery{Candidate: "groovy", Vendor: "apache", Version: version, URL: resolve(base, name), ArchiveType: "zip", Platform: platform})
+			out = append(out, Discovery{Candidate: "groovy", Vendor: "apache", Version: strings.TrimSuffix(dir, "/"), URL: resolve(base, name), ArchiveType: "zip", Platform: platform})
 		}
 	}
 	return out, nil
@@ -56,8 +59,8 @@ func (source Tomcat) Discover(ctx context.Context, platform Platform) ([]Discove
 	if source.RootURL == "" {
 		source = DefaultTomcat()
 	}
-	client := Maven{HTTP: source.HTTPClient}
-	root, err := client.get(ctx, source.RootURL)
+	fetch := newFetcher(source.HTTPClient, 4)
+	root, err := fetch.get(ctx, source.RootURL)
 	if err != nil {
 		return nil, err
 	}
@@ -69,7 +72,7 @@ func (source Tomcat) Discover(ctx context.Context, platform Platform) ([]Discove
 			continue
 		}
 		branchURL := resolve(source.RootURL, branch)
-		body, err := client.get(ctx, branchURL)
+		body, err := fetch.get(ctx, branchURL)
 		if err != nil {
 			return nil, err
 		}
@@ -79,7 +82,7 @@ func (source Tomcat) Discover(ctx context.Context, platform Platform) ([]Discove
 			}
 			version := strings.Trim(strings.TrimSuffix(dir, "/"), "v")
 			base := resolve(branchURL, dir+"bin/")
-			b, err := client.get(ctx, base)
+			b, err := fetch.get(ctx, base)
 			if err != nil {
 				return nil, err
 			}
@@ -88,10 +91,12 @@ func (source Tomcat) Discover(ctx context.Context, platform Platform) ([]Discove
 			}
 		}
 	}
+	SortDiscoveriesNewestFirst(out)
 	return out, nil
 }
 
-// SpringBoot discovers CLI binary ZIPs from Maven metadata.
+// SpringBoot discovers CLI binary ZIPs from Maven metadata, keeping only
+// versions whose artifact is actually downloadable from the mirror.
 type SpringBoot struct {
 	RootURL    string
 	HTTPClient *http.Client
@@ -104,7 +109,8 @@ func (source SpringBoot) Discover(ctx context.Context, platform Platform) ([]Dis
 	if source.RootURL == "" {
 		source = DefaultSpringBoot()
 	}
-	body, err := (Maven{HTTP: source.HTTPClient}).get(ctx, source.RootURL+"maven-metadata.xml")
+	fetch := newFetcher(source.HTTPClient, 6)
+	body, err := fetch.get(ctx, source.RootURL+"maven-metadata.xml")
 	if err != nil {
 		return nil, err
 	}
@@ -121,21 +127,30 @@ func (source SpringBoot) Discover(ctx context.Context, platform Platform) ([]Dis
 		if len(match) != 2 || !stable(version) {
 			continue
 		}
-		if current := latestByBranch[match[1]]; current == "" || compareNumericVersions(version, current) > 0 {
+		if current := latestByBranch[match[1]]; current == "" || CompareNumericVersions(version, current) > 0 {
 			latestByBranch[match[1]] = version
 		}
 	}
-	versions := make([]string, 0, len(latestByBranch))
+	versionsList := make([]string, 0, len(latestByBranch))
 	for _, version := range latestByBranch {
-		versions = append(versions, version)
+		versionsList = append(versionsList, version)
 	}
-	sort.Slice(versions, func(left, right int) bool {
-		return compareNumericVersions(versions[left], versions[right]) > 0
-	})
+	SortVersionsNewestFirst(versionsList)
 	var out []Discovery
-	for _, version := range versions {
+	for _, version := range versionsList {
 		name := "spring-boot-cli-" + version + "-bin.zip"
-		out = append(out, Discovery{Candidate: "springboot", Vendor: "spring", Version: version, URL: source.RootURL + version + "/" + name, ArchiveType: "zip", Platform: platform})
+		url := source.RootURL + version + "/" + name
+		// The metadata lists every version ever published, including ones the
+		// mirror no longer stores. Verify liveness so the catalog only offers
+		// installable artifacts.
+		alive, err := fetch.exists(ctx, url)
+		if err != nil {
+			return nil, err
+		}
+		if !alive {
+			continue
+		}
+		out = append(out, Discovery{Candidate: "springboot", Vendor: "spring", Version: version, URL: url, ArchiveType: "zip", Platform: platform})
 	}
 	return out, nil
 }
