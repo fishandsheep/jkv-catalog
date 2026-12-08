@@ -2,7 +2,13 @@
 
 `jkv-catalog` 是 [jkv](https://github.com/fishandsheep/jkv) 的版本清单仓库。普通贡献者通过一个数据 PR 增加新版本或兼容的新工具；维护者审核后发布签名 Snapshot，用户的 jkv 自动读取它。
 
-Catalog 不保存 JDK、Maven、Gradle 安装包，也不向客户端下发或执行代码、插件、脚本。它只记录已审核的版本、平台、HTTPS 下载地址、归档类型、可选 SHA-256 和撤销信息。
+Catalog 不保存 JDK、Maven、Gradle 安装包，也不向客户端下发或执行代码、插件、脚本。它只记录已审核的版本、平台、HTTPS 下载地址、归档类型、SHA-256 和撤销信息。
+
+与同类工具（SDKMAN、mise、asdf）相比，本仓库的核心承诺：
+
+- **每个制品默认带 SHA-256**：上游发布的校验和优先（`upstream`/`mirror`），否则发布流水线下载后自行计算并如实标注（`catalog-computed`）。
+- **顺序即语义**：Release 在每个 Vendor 内按数字比较从新到旧排列，`jkv install <candidate>` 取到的第一个就是最新稳定版。
+- **每周链接体检**：发现流水线探测全部下载地址，只有镜像不再提供（HTTP 404/410）的制品才会被移除，并在 PR 中逐条说明。
 
 ## 5 分钟：新增版本
 
@@ -40,7 +46,7 @@ Release 最小形状：
 }
 ```
 
-没有上游 SHA-256 也可提交：删除整个 `checksum` 字段，并在 PR 说明原因。不能伪造或填写 Catalog 自行计算的值为上游 checksum。
+同一 Vendor 内的 Release 必须按版本号从新到旧排列（`catalogctl validate` 会检查）。没有上游 SHA-256 也可提交：删除整个 `checksum` 字段并在 PR 说明原因；自动流水线会在下一次运行时补算并如实标注 `catalog-computed`。不能伪造或把自行计算的值宣称为上游 checksum。
 
 ## 新增工具
 
@@ -58,7 +64,7 @@ Release 最小形状：
 
 ## Catalog 与 jkv
 
-v0.0.1 jkv 验证签名 `latest.json` 和不可变 Snapshot，优先 CNB、网络故障时使用 GitHub 或本机可信缓存。客户端不会执行本仓库代码。已发布 Snapshot 永不改写；数据错误提高 `sequence` 前滚，安全问题新增 `revocations`。
+v0.0.1 jkv 验证签名 `latest.json` 和不可变 Snapshot，优先 CNB、网络故障时使用 GitHub 或本机可信缓存。客户端不会执行本仓库代码。已发布 Snapshot 永不改写；数据错误提高 `sequence` 前滚，安全问题新增 `revocations`。客户端按 Snapshot 中的顺序展示版本，并把 Vendor 内第一个 Release 视为最新版——因此本仓库强制每个 Vendor 的 Release 从新到旧排列。
 
 ## 维护与发布
 
@@ -70,4 +76,21 @@ go test ./...
 go vet ./...
 ```
 
-发现任务每周一 03:17（Asia/Shanghai）自动运行：创建数据 PR，CI 通过且无冲突时自动合并，随后自动触发 **Publish catalog** 完成签名发布（`catalog-publication` Environment 无人工审批）。私钥仅在 GitHub `catalog-publication` Environment 中使用。完整步骤见 [发布 workflow](.github/workflows/publish.yml)。
+辅助命令（数据维护者常用）：
+
+```sh
+# 合并新发现的版本与已审核数据（保留镜像仍在提供的历史版本）
+go run ./cmd/catalogctl merge data/catalog-input.json generated.json final.json
+# 为缺失 SHA-256 的制品补算（如实标注 catalog-computed，受大小/总量预算限制）
+go run ./cmd/catalogctl checksums -o final.json --max-file-bytes 268435456 final.json
+# 探测所有下载地址；--prune 移除确认 404/410 的制品并输出 Markdown 报告
+go run ./cmd/catalogctl check -o final.json --prune --report check-report.md final.json
+# 生成两份快照之间的变更摘要（Markdown）
+go run ./cmd/catalogctl diff old.json new.json
+```
+
+### 发布流水线
+
+`main` 分支上任何触碰 `data/**` 或 `schema/**` 的推送都会自动触发 **Publish catalog**：构建、验证序号单调性、Ed25519 签名，然后发布不可变 Release（`catalog-v1-NNNNNN`）并更新双端 `catalog-latest` 指针（GitHub + CNB）。发布前会用已公开的 `latest.json` 做守卫：序号倒退直接失败，相同序号不同字节直接失败，字节完全相同则跳过。
+
+每周一 03:17（Asia/Shanghai）发现任务自动运行：`assemble → merge → checksums → check --prune → validate`，生成带变更摘要和链接体检报告的滚动 PR；CI 通过且无冲突时自动合并，随后的推送自动完成签名发布。私钥仅在 GitHub `catalog-publication` Environment 中使用。完整步骤见 [发布 workflow](.github/workflows/publish.yml)。

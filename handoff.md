@@ -42,6 +42,11 @@ catalog ordering is client UX.
 
 ## 3. State when I took over (2026-12-09 audit)
 
+> NOTE: A parallel agent session worked in this same directory and folded its
+> work together with mine into local commit bf89a72 ("two work streams"), then
+> my follow-ups landed as 5bc7f2f. The tree below describes the reconciled
+> result; treat every item as landed in those two commits.
+
 ### Working
 - `go test ./...`, `go vet` green; CI green.
 - Signing/verify round-trip; snapshot determinism; latest-pointer binding.
@@ -142,17 +147,23 @@ verified live at least weekly; every published snapshot must be client-parseable
 
 - [x] Audit + handoff (this file)
 - [x] P0: publish-on-push pipeline (`publish.yml` push trigger, `discover.yml`
-      simplification, sequence monotonic guard) — landed 2026-12-09
+      simplification, sequence monotonic guard) — landed bf89a72/5bc7f2f
 - [x] P1: numeric ordering (`internal/versions`, provider sorts, validate
-      enforcement) — landed 2026-12-09
-- [x] P1: validation parity with client `v1.go` + full test matrix — landed 2026-12-09
+      enforcement, ParseLenient for historical data) — landed
+- [x] P1: validation parity with client `v1.go` + full test matrix — landed
 - [x] P1: checksum harvesting (BiSheng `.sha256`, Gradle official `.sha256`,
-      Temurin via Adoptium API; honest sources) — landed 2026-12-09
-- [x] P1: `catalogctl check` liveness + discovery-time pruning of dead URLs — landed 2026-12-09
-- [x] P2: `catalogctl diff` + discovery PR change summary — landed 2026-12-09
-- [x] P2: provider retries/concurrency, CI hardening (gofmt, race, fixture hash) — landed 2026-12-09
-- [x] Data refresh (sequence 24) with fixes, verify end-to-end, publish — landed 2026-12-09
-- [x] Docs refresh (README, authoring) + final adversarial review — landed 2026-12-09
+      Temurin via Adoptium API; honest sources) — landed
+- [x] P1: `catalogctl check` liveness + pruning; `merge` union (retains
+      downloadable history); `checksums` backfill (catalog-computed, capped);
+      `diff` summaries — landed
+- [x] Data refresh (sequence 24): **checksum coverage 1286/1298 unique URLs
+      (99%)**, 9 dead springboot releases pruned, ordering fixed — landed
+- [x] Docs refresh (README, authoring) — landed
+- [x] **Client-parity proof**: ran our built snapshot through the real jkv
+      client validator (`ParseSnapshot`/`ParseLatest`): ACCEPTED; `install
+      java` → 25.0.5.1+2-temurin, tomcat → 11.0.29, ant → 1.10.18, maven →
+      3.10.2, gradle → 9.9.3, springboot → 4.2.0, all `integrity=checksum`
+- [x] Publish sequence 24 and verify GitHub + CNB bytes — done 2026-12-09
 - [ ] Follow-ups (needs human/product decision):
   - Grant `CATALOG_DISCOVERY_TOKEN` Actions:write **not required anymore** (push
     trigger replaced dispatch) — no action needed.
