@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sequence": 24,
-  "published_at": "2026-12-08T16:47:04Z",
+  "published_at": "2026-12-08T16:40:29Z",
   "source_commit": "b3d60b62d43f6f00123b625fff9e2698ff75852d",
   "min_client_version": "0.0.1",
   "candidates": [
@@ -875,7 +875,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_x64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b0adf54caf49189d63b4bcec1094443fddac802a81d9a01216d76de600c9ea90",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-8.31.30-linux-aarch64",
@@ -886,7 +891,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_aarch64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7babba7d161db1931d9488a830860797123581b585a3bd75fa601390c67598b6",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-8.31.30-windows-x64",
@@ -897,7 +907,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.31.30/Alibaba_Dragonwell_Standard_8.31.30_x64_windows.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "244e23f1b9242e4fc2296c743b208ace9f73bc74442f80d689f66b6784f78aeb",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -931,7 +946,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.10.2-linux-aarch64",
@@ -942,7 +962,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.10.2-darwin-x64",
@@ -953,7 +978,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.10.2-darwin-aarch64",
@@ -964,7 +994,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.10.2-windows-x64",
@@ -975,7 +1010,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.10.2-windows-aarch64",
@@ -986,7 +1026,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -1004,7 +1049,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.9.16-linux-aarch64",
@@ -1015,7 +1065,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.9.16-darwin-x64",
@@ -1026,7 +1081,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.9.16-darwin-aarch64",
@@ -1037,7 +1097,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.9.16-windows-x64",
@@ -1048,7 +1113,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "maven-apache-3.9.16-windows-aarch64",
@@ -1059,7 +1129,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -20729,7 +20804,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.10.18-linux-aarch64",
@@ -20740,7 +20820,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.10.18-darwin-x64",
@@ -20751,7 +20836,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.10.18-darwin-aarch64",
@@ -20762,7 +20852,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.10.18-windows-x64",
@@ -20773,7 +20868,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.10.18-windows-aarch64",
@@ -20784,7 +20884,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -20802,7 +20907,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.9.16-linux-aarch64",
@@ -20813,7 +20923,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.9.16-darwin-x64",
@@ -20824,7 +20939,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.9.16-darwin-aarch64",
@@ -20835,7 +20955,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.9.16-windows-x64",
@@ -20846,7 +20971,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a815d3f323efa30db3451cc7c6d111ef343bbe2738e23161dbee1cbbeecf5b9a",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "ant-apache-1.9.16-windows-aarch64",
@@ -20857,7 +20987,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip"
+                  "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a815d3f323efa30db3451cc7c6d111ef343bbe2738e23161dbee1cbbeecf5b9a",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -20891,7 +21026,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-6.0.1-linux-aarch64",
@@ -20902,7 +21042,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-6.0.1-darwin-x64",
@@ -20913,7 +21058,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-6.0.1-darwin-aarch64",
@@ -20924,7 +21074,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-6.0.1-windows-x64",
@@ -20935,7 +21090,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-6.0.1-windows-aarch64",
@@ -20946,7 +21106,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -20964,7 +21129,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-5.1.4-linux-aarch64",
@@ -20975,7 +21145,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-5.1.4-darwin-x64",
@@ -20986,7 +21161,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-5.1.4-darwin-aarch64",
@@ -20997,7 +21177,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-5.1.4-windows-x64",
@@ -21008,7 +21193,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-5.1.4-windows-aarch64",
@@ -21019,7 +21209,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21037,7 +21232,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-4.0.33-linux-aarch64",
@@ -21048,7 +21248,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-4.0.33-darwin-x64",
@@ -21059,7 +21264,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-4.0.33-darwin-aarch64",
@@ -21070,7 +21280,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-4.0.33-windows-x64",
@@ -21081,7 +21296,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-4.0.33-windows-aarch64",
@@ -21092,7 +21312,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21110,7 +21335,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-3.0.25-linux-aarch64",
@@ -21121,7 +21351,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-3.0.25-darwin-x64",
@@ -21132,7 +21367,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-3.0.25-darwin-aarch64",
@@ -21143,7 +21383,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-3.0.25-windows-x64",
@@ -21154,7 +21399,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "groovy-apache-3.0.25-windows-aarch64",
@@ -21165,7 +21415,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip"
+                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -21199,7 +21454,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "jmeter-apache-5.6.3-linux-aarch64",
@@ -21210,7 +21470,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "jmeter-apache-5.6.3-darwin-x64",
@@ -21221,7 +21486,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "jmeter-apache-5.6.3-darwin-aarch64",
@@ -21232,7 +21502,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "jmeter-apache-5.6.3-windows-x64",
@@ -21243,7 +21518,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "jmeter-apache-5.6.3-windows-aarch64",
@@ -21254,7 +21534,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip"
+                  "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -21288,7 +21573,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-11.0.29-linux-aarch64",
@@ -21299,7 +21589,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-11.0.29-darwin-x64",
@@ -21310,7 +21605,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-11.0.29-darwin-aarch64",
@@ -21321,7 +21621,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-11.0.29-windows-x64",
@@ -21332,7 +21637,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f481261ff5bb8367740927ce45fba82c25dccf534a5936135f29380e99e5d649",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-11.0.29-windows-aarch64",
@@ -21343,7 +21653,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f481261ff5bb8367740927ce45fba82c25dccf534a5936135f29380e99e5d649",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21361,7 +21676,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.62-linux-aarch64",
@@ -21372,7 +21692,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.62-darwin-x64",
@@ -21383,7 +21708,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.62-darwin-aarch64",
@@ -21394,7 +21724,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.62-windows-x64",
@@ -21405,7 +21740,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "6786ffd97dc0d3f7776bd0aa4ae3dcf9a2e0f77c92414e72579bfe36271a50b1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.62-windows-aarch64",
@@ -21416,7 +21756,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "6786ffd97dc0d3f7776bd0aa4ae3dcf9a2e0f77c92414e72579bfe36271a50b1",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21434,7 +21779,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.61-linux-aarch64",
@@ -21445,7 +21795,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.61-darwin-x64",
@@ -21456,7 +21811,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.61-darwin-aarch64",
@@ -21467,7 +21827,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.61-windows-x64",
@@ -21478,7 +21843,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "4fe3a757001f3f591a3036cb4a43e34038351deee6403e0eb14bc39b228c9116",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-10.1.61-windows-aarch64",
@@ -21489,7 +21859,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "4fe3a757001f3f591a3036cb4a43e34038351deee6403e0eb14bc39b228c9116",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21507,7 +21882,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.124-linux-aarch64",
@@ -21518,7 +21898,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.124-darwin-x64",
@@ -21529,7 +21914,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.124-darwin-aarch64",
@@ -21540,7 +21930,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.124-windows-x64",
@@ -21551,7 +21946,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5e928ef144865aa7d32d87766c391a9753f58a902d73fd043b6024944e092a30",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.124-windows-aarch64",
@@ -21562,7 +21962,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "5e928ef144865aa7d32d87766c391a9753f58a902d73fd043b6024944e092a30",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21580,7 +21985,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.123-linux-aarch64",
@@ -21591,7 +22001,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.123-darwin-x64",
@@ -21602,7 +22017,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.123-darwin-aarch64",
@@ -21613,7 +22033,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.123-windows-x64",
@@ -21624,7 +22049,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cf33b2ba1414434c9008e42de31975c888d9cf3cc1228109b197793fab00f0f4",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "tomcat-apache-9.0.123-windows-aarch64",
@@ -21635,7 +22065,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip"
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "cf33b2ba1414434c9008e42de31975c888d9cf3cc1228109b197793fab00f0f4",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }
@@ -21669,7 +22104,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.2.0-linux-aarch64",
@@ -21680,7 +22120,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.2.0-darwin-x64",
@@ -21691,7 +22136,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.2.0-darwin-aarch64",
@@ -21702,7 +22152,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.2.0-windows-x64",
@@ -21713,7 +22168,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.2.0-windows-aarch64",
@@ -21724,7 +22184,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21742,7 +22207,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.1.3-linux-aarch64",
@@ -21753,7 +22223,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.1.3-darwin-x64",
@@ -21764,7 +22239,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.1.3-darwin-aarch64",
@@ -21775,7 +22255,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.1.3-windows-x64",
@@ -21786,7 +22271,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.1.3-windows-aarch64",
@@ -21797,7 +22287,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21815,7 +22310,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.0.10-linux-aarch64",
@@ -21826,7 +22326,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.0.10-darwin-x64",
@@ -21837,7 +22342,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.0.10-darwin-aarch64",
@@ -21848,7 +22358,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.0.10-windows-x64",
@@ -21859,7 +22374,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-4.0.10-windows-aarch64",
@@ -21870,7 +22390,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21888,7 +22413,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.5.16-linux-aarch64",
@@ -21899,7 +22429,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.5.16-darwin-x64",
@@ -21910,7 +22445,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.5.16-darwin-aarch64",
@@ -21921,7 +22461,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.5.16-windows-x64",
@@ -21932,7 +22477,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.5.16-windows-aarch64",
@@ -21943,7 +22493,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.5.16/spring-boot-cli-3.5.16-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "af2572fca91bf2d615e3617522de65832ff196fd9afd8cd1abee1803149e8205",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21961,7 +22516,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.4.13-linux-aarch64",
@@ -21972,7 +22532,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.4.13-darwin-x64",
@@ -21983,7 +22548,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.4.13-darwin-aarch64",
@@ -21994,7 +22564,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.4.13-windows-x64",
@@ -22005,7 +22580,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.4.13-windows-aarch64",
@@ -22016,7 +22596,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.4.13/spring-boot-cli-3.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2c9514f0deef6d2e0add03c340a7da2f982d2a951affb3df070b39741eec23e9",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22034,7 +22619,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.3.13-linux-aarch64",
@@ -22045,7 +22635,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.3.13-darwin-x64",
@@ -22056,7 +22651,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.3.13-darwin-aarch64",
@@ -22067,7 +22667,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.3.13-windows-x64",
@@ -22078,7 +22683,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.3.13-windows-aarch64",
@@ -22089,7 +22699,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.3.13/spring-boot-cli-3.3.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ad91f9f5f94664584f3f4e02c525db8552ae25a84d3255ae8ead3259a2be2d31",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22107,7 +22722,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.2.12-linux-aarch64",
@@ -22118,7 +22738,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.2.12-darwin-x64",
@@ -22129,7 +22754,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.2.12-darwin-aarch64",
@@ -22140,7 +22770,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.2.12-windows-x64",
@@ -22151,7 +22786,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.2.12-windows-aarch64",
@@ -22162,7 +22802,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.2.12/spring-boot-cli-3.2.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "2d0bf650096ae5050f41e1760d751c6dc43f125391bca9a56e9160f08ef465c8",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22180,7 +22825,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.1.12-linux-aarch64",
@@ -22191,7 +22841,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.1.12-darwin-x64",
@@ -22202,7 +22857,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.1.12-darwin-aarch64",
@@ -22213,7 +22873,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.1.12-windows-x64",
@@ -22224,7 +22889,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.1.12-windows-aarch64",
@@ -22235,7 +22905,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.1.12/spring-boot-cli-3.1.12-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "857348ee5e8dbff91864e6f5629010435fc6aaf0628a2623c49f9b846ee5a326",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22253,7 +22928,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.0.13-linux-aarch64",
@@ -22264,7 +22944,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.0.13-darwin-x64",
@@ -22275,7 +22960,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.0.13-darwin-aarch64",
@@ -22286,7 +22976,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.0.13-windows-x64",
@@ -22297,7 +22992,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-3.0.13-windows-aarch64",
@@ -22308,7 +23008,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/3.0.13/spring-boot-cli-3.0.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8fe52d6166cb48bd6658400acc143436b213fd10ba809c777a53b8c881b24bc7",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22326,7 +23031,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.7.18-linux-aarch64",
@@ -22337,7 +23047,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.7.18-darwin-x64",
@@ -22348,7 +23063,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.7.18-darwin-aarch64",
@@ -22359,7 +23079,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.7.18-windows-x64",
@@ -22370,7 +23095,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.7.18-windows-aarch64",
@@ -22381,7 +23111,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.7.18/spring-boot-cli-2.7.18-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b6babe568445baa7b2a0585faf7e05c5c3b5ced0bc0409ee2607a786aac6a234",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22399,7 +23134,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.6.15-linux-aarch64",
@@ -22410,7 +23150,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.6.15-darwin-x64",
@@ -22421,7 +23166,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.6.15-darwin-aarch64",
@@ -22432,7 +23182,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.6.15-windows-x64",
@@ -22443,7 +23198,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.6.15-windows-aarch64",
@@ -22454,7 +23214,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.6.15/spring-boot-cli-2.6.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "1e66fe59a9319797d7363c14ffd82db3b47720daccef434bc4158cb6ddb31890",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22472,7 +23237,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.5.15-linux-aarch64",
@@ -22483,7 +23253,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.5.15-darwin-x64",
@@ -22494,7 +23269,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.5.15-darwin-aarch64",
@@ -22505,7 +23285,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.5.15-windows-x64",
@@ -22516,7 +23301,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.5.15-windows-aarch64",
@@ -22527,7 +23317,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.5.15/spring-boot-cli-2.5.15-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "57ba121780de88b253726fbf5ad7d48e79aee4cbe7d176af7021c14194ca6c1e",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22545,7 +23340,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.4.13-linux-aarch64",
@@ -22556,7 +23356,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.4.13-darwin-x64",
@@ -22567,7 +23372,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.4.13-darwin-aarch64",
@@ -22578,7 +23388,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.4.13-windows-x64",
@@ -22589,7 +23404,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.4.13-windows-aarch64",
@@ -22600,7 +23420,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.4.13/spring-boot-cli-2.4.13-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "73e8424dc1c7667d04e023c7ea3dcb63f59b55b3814bed5a4d8ea15050d09374",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -22618,7 +23443,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.3.12.RELEASE-linux-aarch64",
@@ -22629,7 +23459,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.3.12.RELEASE-darwin-x64",
@@ -22640,7 +23475,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.3.12.RELEASE-darwin-aarch64",
@@ -22651,7 +23491,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.3.12.RELEASE-windows-x64",
@@ -22662,7 +23507,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "springboot-spring-2.3.12.RELEASE-windows-aarch64",
@@ -22673,664 +23523,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "2.2.13.RELEASE",
-              "selector": "2.2.13.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.2.13.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.2.13.RELEASE/spring-boot-cli-2.2.13.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "2.1.18.RELEASE",
-              "selector": "2.1.18.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.1.18.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.1.18.RELEASE/spring-boot-cli-2.1.18.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "2.0.9.RELEASE",
-              "selector": "2.0.9.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-2.0.9.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.0.9.RELEASE/spring-boot-cli-2.0.9.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.5.22.RELEASE",
-              "selector": "1.5.22.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.5.22.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.5.22.RELEASE/spring-boot-cli-1.5.22.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.4.7.RELEASE",
-              "selector": "1.4.7.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.4.7.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.4.7.RELEASE/spring-boot-cli-1.4.7.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.3.8.RELEASE",
-              "selector": "1.3.8.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.3.8.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.3.8.RELEASE/spring-boot-cli-1.3.8.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.2.8.RELEASE",
-              "selector": "1.2.8.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.2.8.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.2.8.RELEASE/spring-boot-cli-1.2.8.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.1.12.RELEASE",
-              "selector": "1.1.12.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.1.12.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.1.12.RELEASE/spring-boot-cli-1.1.12.RELEASE-bin.zip"
-                }
-              ]
-            },
-            {
-              "version": "1.0.2.RELEASE",
-              "selector": "1.0.2.RELEASE",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
-                },
-                {
-                  "artifact_id": "springboot-spring-1.0.2.RELEASE-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/1.0.2.RELEASE/spring-boot-cli-1.0.2.RELEASE-bin.zip"
+                  "url": "https://maven.aliyun.com/repository/central/org/springframework/boot/spring-boot-cli/2.3.12.RELEASE/spring-boot-cli-2.3.12.RELEASE-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "8f11c7491b868fb287be8c6f02e83b74ffb1ea5d61a6f8085ae53071f3ffe164",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             }

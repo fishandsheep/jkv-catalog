@@ -55,6 +55,13 @@ func runChecksums(args []string, stdout, stderr io.Writer) int {
 	digests, stats := computeChecksums(context.Background(), client, urls, *concurrency, *maxFileBytes, *maxTotalBytes)
 	applyComputedChecksums(&value, digests)
 
+	// Surface failures so CI logs name the exact URLs that need attention.
+	for _, rawURL := range urls {
+		if digests[rawURL] == "" {
+			fmt.Fprintf(stdout, "checksums: no digest for %s\n", rawURL)
+		}
+	}
+
 	raw, err := snapshot.Encode(value)
 	if err != nil {
 		fmt.Fprintf(stderr, "encode: %v\n", err)

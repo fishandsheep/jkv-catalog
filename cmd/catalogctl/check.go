@@ -63,12 +63,8 @@ func runCheck(args []string, stdout, stderr io.Writer) int {
 
 	if *prune {
 		pruned, removed := pruneDeadArtifacts(value, byURL)
-		removedLines := make([]string, 0, len(removed))
-		for _, item := range removed {
-			removedLines = append(removedLines, fmt.Sprintf("pruned %s %s/%s %s", item.candidate, item.vendor, item.version, item.url))
-		}
-		for _, line := range removedLines {
-			fmt.Fprintln(stdout, line)
+		for _, url := range uniqueSortedStrings(removed) {
+			fmt.Fprintf(stdout, "pruned dead artifact %s\n", url)
 		}
 		if *output != "" {
 			raw, err := snapshot.Encode(pruned)
@@ -82,6 +78,9 @@ func runCheck(args []string, stdout, stderr io.Writer) int {
 			}
 			fmt.Fprintf(stdout, "wrote %s\n", *output)
 		}
+		// Pruning is the remedy for dead links, so this mode always succeeds;
+		// the report records what was removed.
+		return 0
 	} else if *output != "" {
 		if err := os.WriteFile(*output, input, 0o644); err != nil {
 			fmt.Fprintf(stderr, "write %s: %v\n", *output, err)
@@ -91,8 +90,22 @@ func runCheck(args []string, stdout, stderr io.Writer) int {
 	return exitCodeFor(checks)
 }
 
-// exitCodeFor fails the run only when artifacts are definitively dead, so
-// CI surfaces real problems without breaking on rate limits.
+func uniqueSortedStrings(refs []deadRef) []string {
+	seen := map[string]bool{}
+	var out []string
+	for _, item := range refs {
+		if !seen[item.url] {
+			seen[item.url] = true
+			out = append(out, item.url)
+		}
+	}
+	sort.Strings(out)
+	return out
+}
+
+// exitCodeFor fails the run (non-prune mode) only when artifacts are
+// definitively dead, so CI surfaces real problems without breaking on rate
+// limits. With --prune the command already succeeded by removing them.
 func exitCodeFor(checks []provider.URLCheck) int {
 	for _, check := range checks {
 		if check.Status == provider.CheckDead {

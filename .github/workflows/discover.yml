@@ -39,17 +39,16 @@ jobs:
           #    silently shrink the catalog.
           go run ./cmd/catalogctl merge data/catalog-input.json generated.json merged.json
           # 3. Backfill SHA-256 for artifacts without one (honest
-          #    catalog-computed source, capped budget).
-          go run ./cmd/catalogctl checksums -o checksummed.json merged.json
+          #    catalog-computed source, capped budget; larger JDKs up to
+          #    256 MiB are included so Dragonwell gets pinned too).
+          go run ./cmd/catalogctl checksums -o checksummed.json \
+            --max-file-bytes 268435456 --max-total-bytes 4294967296 \
+            --timeout-seconds 600 --concurrency 4 merged.json
           # 4. Probe every artifact URL; prune only definitive 404/410 deaths.
-          #    Exit 3 means dead links existed and were pruned; that is a
-          #    normal weekly outcome, not a failure.
-          check_code=0
+          #    Pruning is the remedy, so this succeeds even when links died;
+          #    the report documents them in the PR body.
           go run ./cmd/catalogctl check -o final.json --prune --concurrency 12 \
-            --report check-report.md checksummed.json || check_code=$?
-          if test "$check_code" -ne 0 -a "$check_code" -ne 3; then
-            exit "$check_code"
-          fi
+            --report check-report.md checksummed.json
           go run ./cmd/catalogctl validate final.json
           go run ./cmd/catalogctl diff data/catalog-input.json final.json > diff-report.md || true
           jq -S 'del(.sequence, .published_at, .source_commit)' data/catalog-input.json > current-semantic.json
