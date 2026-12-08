@@ -13,6 +13,16 @@ jobs:
         with:
           go-version: '1.24.x'
           cache: false
-      - run: go run ./cmd/catalogctl validate data/catalog-input.json
-      - run: go test ./...
-      - run: go vet ./...
+      - name: Formatting is clean
+        run: |
+          test -z "$(gofmt -l cmd internal)" || { gofmt -l cmd internal; exit 1; }
+      - name: Validate reviewed data
+        run: go run ./cmd/catalogctl validate data/catalog-input.json
+      - name: Test
+        run: go test -race ./...
+      - name: Vet
+        run: go vet ./...
+      - name: Canonical output is stable
+        run: |
+          go run ./cmd/catalogctl build fixtures/minimal-v1.json "$RUNNER_TEMP/catalog-v1.json"
+          (cd "$RUNNER_TEMP" && sha256sum -c "$GITHUB_WORKSPACE/fixtures/minimal-v1.sha256")

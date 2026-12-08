@@ -2,12 +2,9 @@ package provider
 
 import (
 	"context"
-	"fmt"
-	"io"
 	"net/http"
 	"net/url"
 	"regexp"
-	"sort"
 	"strings"
 )
 
@@ -23,25 +20,23 @@ func (source Maven) Discover(ctx context.Context, platform Platform) ([]Discover
 	if source.RootURL == "" {
 		source = DefaultMaven()
 	}
-	if source.HTTP == nil {
-		source.HTTP = http.DefaultClient
-	}
-	root, err := source.get(ctx, source.RootURL)
+	fetch := newFetcher(source.HTTP, 4)
+	root, err := fetch.get(ctx, source.RootURL)
 	if err != nil {
 		return nil, err
 	}
 	directoryRE := regexp.MustCompile(`^[0-9]+(?:\.[0-9]+)+/$`)
-	versions := []string{}
+	versionsList := []string{}
 	for _, link := range links(root) {
 		if directoryRE.MatchString(link) && stable(strings.TrimSuffix(link, "/")) {
-			versions = append(versions, link)
+			versionsList = append(versionsList, link)
 		}
 	}
-	sort.Sort(sort.Reverse(sort.StringSlice(versions)))
+	SortVersionsNewestFirst(versionsList)
 	var out []Discovery
-	for _, version := range versions {
+	for _, version := range versionsList {
 		base := resolve(source.RootURL, version+"binaries/")
-		body, err := source.get(ctx, base)
+		body, err := fetch.get(ctx, base)
 		if err != nil {
 			return nil, err
 		}
@@ -51,26 +46,6 @@ func (source Maven) Discover(ctx context.Context, platform Platform) ([]Discover
 		}
 	}
 	return out, nil
-}
-
-func (source Maven) get(ctx context.Context, rawURL string) ([]byte, error) {
-	if source.HTTP == nil {
-		source.HTTP = http.DefaultClient
-	}
-	request, err := http.NewRequestWithContext(ctx, http.MethodGet, rawURL, nil)
-	if err != nil {
-		return nil, err
-	}
-	request.Header.Set("User-Agent", "jkv-catalog/0.3")
-	response, err := source.HTTP.Do(request)
-	if err != nil {
-		return nil, err
-	}
-	defer response.Body.Close()
-	if response.StatusCode < 200 || response.StatusCode >= 300 {
-		return nil, fmt.Errorf("get %s: HTTP %s", rawURL, response.Status)
-	}
-	return io.ReadAll(io.LimitReader(response.Body, 16<<20))
 }
 
 func links(body []byte) []string {

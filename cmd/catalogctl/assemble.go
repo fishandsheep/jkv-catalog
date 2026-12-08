@@ -14,33 +14,46 @@ import (
 	"github.com/fishandsheep/jkv-catalog/internal/snapshot"
 )
 
-type candidateMeta struct{ name, display, description, homepage, defaultVendor string }
+type candidateMeta struct{ name, display, description, homepage, homeEnv, defaultVendor string }
 
 var initialCandidates = []candidateMeta{
-	{"java", "Java", "JDK distributions", "https://adoptium.net/", "temurin"},
-	{"maven", "Apache Maven", "Build automation", "https://maven.apache.org/", "apache"},
-	{"gradle", "Gradle", "Build automation", "https://gradle.org/", "gradle"},
-	{"ant", "Apache Ant", "Build automation", "https://ant.apache.org/", "apache"},
-	{"groovy", "Apache Groovy", "Programming language", "https://groovy-lang.org/", "apache"},
-	{"jmeter", "Apache JMeter", "Load testing", "https://jmeter.apache.org/", "apache"},
-	{"tomcat", "Apache Tomcat", "Servlet container", "https://tomcat.apache.org/", "apache"},
-	{"springboot", "Spring Boot CLI", "Spring Boot command line tool", "https://spring.io/projects/spring-boot", "spring"},
+	{"java", "Java", "JDK distributions", "https://adoptium.net/", "JAVA_HOME", "temurin"},
+	{"maven", "Apache Maven", "Build automation", "https://maven.apache.org/", "MAVEN_HOME", "apache"},
+	{"gradle", "Gradle", "Build automation", "https://gradle.org/", "GRADLE_HOME", "gradle"},
+	{"ant", "Apache Ant", "Build automation", "https://ant.apache.org/", "ANT_HOME", "apache"},
+	{"groovy", "Apache Groovy", "Programming language", "https://groovy-lang.org/", "GROOVY_HOME", "apache"},
+	{"jmeter", "Apache JMeter", "Load testing", "https://jmeter.apache.org/", "JMETER_HOME", "apache"},
+	{"tomcat", "Apache Tomcat", "Servlet container", "https://tomcat.apache.org/", "CATALINA_HOME", "apache"},
+	{"springboot", "Spring Boot CLI", "Spring Boot command line tool", "https://spring.io/projects/spring-boot", "SPRING_HOME", "spring"},
 }
 
+// discoverFunc resolves a candidate name to its reviewed discovery adapter.
+type discoverFunc func(candidate string) (provider.Discoverer, bool)
+
 func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit string) ([]byte, error) {
+	return assembleWith(ctx, provider.Default, sequence, publishedAt, sourceCommit)
+}
+
+func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, publishedAt, sourceCommit string) ([]byte, error) {
 	value := snapshot.Snapshot{SchemaVersion: 1, Sequence: sequence, PublishedAt: publishedAt, SourceCommit: sourceCommit, MinClientVersion: "0.0.1"}
 	platforms := []provider.Platform{{OS: "linux", Arch: "x64"}, {OS: "linux", Arch: "aarch64"}, {OS: "darwin", Arch: "x64"}, {OS: "darwin", Arch: "aarch64"}, {OS: "windows", Arch: "x64"}, {OS: "windows", Arch: "aarch64"}}
 	for _, meta := range initialCandidates {
-		source, ok := provider.Default(meta.name)
+		source, ok := discover(meta.name)
 		if !ok {
 			return nil, fmt.Errorf("provider missing for %s", meta.name)
 		}
 		grouped := map[string]map[string][]provider.Discovery{}
+		jobs := make([]func(context.Context) ([]provider.Discovery, error), 0, len(platforms))
 		for _, platform := range platforms {
-			found, err := source.Discover(ctx, platform)
-			if err != nil {
-				return nil, fmt.Errorf("discover %s %s/%s: %w", meta.name, platform.OS, platform.Arch, err)
-			}
+			jobs = append(jobs, func(ctx context.Context) ([]provider.Discovery, error) {
+				return source.Discover(ctx, platform)
+			})
+		}
+		perPlatform, err := provider.Parallel(ctx, len(platforms), jobs)
+		if err != nil {
+			return nil, fmt.Errorf("discover %s: %w", meta.name, err)
+		}
+		for _, found := range perPlatform {
 			for _, item := range found {
 				if grouped[item.Vendor] == nil {
 					grouped[item.Vendor] = map[string][]provider.Discovery{}
@@ -48,16 +61,25 @@ func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit st
 				grouped[item.Vendor][item.Version] = append(grouped[item.Vendor][item.Version], item)
 			}
 		}
-		candidate := snapshot.Candidate{Name: meta.name, DisplayName: meta.display, Description: meta.description, Homepage: meta.homepage, DefaultVendor: meta.defaultVendor}
-		vendors := sortedMapKeys(grouped)
-		for _, vendorName := range vendors {
+		candidate := snapshot.Candidate{Name: meta.name, DisplayName: meta.display, Description: meta.description, Homepage: meta.homepage, HomeEnv: meta.homeEnv, DefaultVendor: meta.defaultVendor}
+		for _, vendorName := range vendorOrder(meta.defaultVendor, grouped) {
 			vendor := snapshot.Vendor{Name: vendorName, DisplayName: vendorDisplay(vendorName)}
-			versions := sortedMapKeys(grouped[vendorName])
-			for _, version := range versions {
+			versionsList := make([]string, 0, len(grouped[vendorName]))
+			for version := range grouped[vendorName] {
+				versionsList = append(versionsList, version)
+			}
+			// The client treats releases[0] as "latest", so order is UX:
+			// numeric descending, never string order.
+			provider.SortVersionsNewestFirst(versionsList)
+			for _, version := range versionsList {
 				artifacts := grouped[vendorName][version]
 				release := snapshot.Release{Version: version, Selector: selector(meta.name, vendorName, version), SupportTier: tier(meta.name, vendorName)}
 				for _, item := range artifacts {
-					release.Artifacts = append(release.Artifacts, snapshot.Artifact{ArtifactID: artifactID(item), ArchiveType: item.ArchiveType, Platforms: []snapshot.Platform{{OS: item.Platform.OS, Arch: item.Platform.Arch}}, URL: item.URL})
+					artifact := snapshot.Artifact{ArtifactID: artifactID(item), ArchiveType: item.ArchiveType, Platforms: []snapshot.Platform{{OS: item.Platform.OS, Arch: item.Platform.Arch}}, URL: item.URL}
+					if item.Checksum != nil {
+						artifact.Checksum = &snapshot.Checksum{Algorithm: "sha256", Value: item.Checksum.Value, Source: item.Checksum.Source, SourceURL: item.Checksum.SourceURL}
+					}
+					release.Artifacts = append(release.Artifacts, artifact)
 				}
 				vendor.Releases = append(vendor.Releases, release)
 			}
@@ -72,13 +94,21 @@ func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit st
 	return snapshot.Build(raw)
 }
 
-func sortedMapKeys[T any](items map[string]T) []string {
-	keys := make([]string, 0, len(items))
-	for key := range items {
-		keys = append(keys, key)
+// vendorOrder places the default vendor first — clients resolve
+// `install <candidate>` against the first release of the first vendor — then
+// the remaining vendors alphabetically for deterministic output.
+func vendorOrder(defaultVendor string, grouped map[string]map[string][]provider.Discovery) []string {
+	others := make([]string, 0, len(grouped))
+	for name := range grouped {
+		if name != defaultVendor {
+			others = append(others, name)
+		}
 	}
-	sort.Sort(sort.Reverse(sort.StringSlice(keys)))
-	return keys
+	sort.Strings(others)
+	if _, ok := grouped[defaultVendor]; ok {
+		return append([]string{defaultVendor}, others...)
+	}
+	return others
 }
 func tier(candidate, vendor string) string {
 	if candidate == "maven" || candidate == "gradle" || (candidate == "java" && vendor == "temurin") {

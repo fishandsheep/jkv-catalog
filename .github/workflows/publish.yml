@@ -1,17 +1,25 @@
 name: Publish catalog
 
 on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'schema/**']
   workflow_dispatch:
     inputs:
       data_file:
         description: Reviewed declarative input path
         required: true
-        default: fixtures/minimal-v1.json
+        default: data/catalog-input.json
         type: string
       dry_run:
         description: Build and verify only; do not create a release
         required: true
         default: true
+        type: boolean
+      skip_sequence_guard:
+        description: Bootstrap escape hatch - skip the monotonicity guard (manual dispatch only)
+        required: false
+        default: false
         type: boolean
 
 permissions:
@@ -32,27 +40,89 @@ jobs:
         with:
           go-version: '1.24.x'
           cache: false
-      - name: Validate reviewed input
+      - name: Resolve publication inputs
+        id: inputs
         env:
           DATA_FILE: ${{ inputs.data_file }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
+          # Push events publish the merged data file for real; dispatch events
+          # keep explicit control, defaulting to a dry run.
+          DATA_FILE="${DATA_FILE:-data/catalog-input.json}"
           DATA_FILE="${DATA_FILE#"${DATA_FILE%%[![:space:]]*}"}"
           DATA_FILE="${DATA_FILE%"${DATA_FILE##*[![:space:]]}"}"
           test -n "$DATA_FILE"
-          case "$DRY_RUN:$DATA_FILE" in
-            true:fixtures/*.json|true:data/*.json|false:data/*.json) ;;
-            *) echo "data_file must be a JSON file below data/" >&2; exit 2 ;;
+          DRY_RUN="${DRY_RUN:-false}"
+          case "$DATA_FILE" in
+            data/*.json) test -f "$DATA_FILE" ;;
+            fixtures/*.json) test -f "$DATA_FILE" ;;
+            *) echo "data_file must be a JSON file below data/ or fixtures/" >&2; exit 2 ;;
           esac
-          test -f "$DATA_FILE"
-          go run ./cmd/catalogctl validate "$DATA_FILE"
+          # Real publications always come from the reviewed data file.
+          if test "$DRY_RUN" != true && [[ "$DATA_FILE" != data/* ]]; then
+            echo "publishing (dry_run=false) requires a data/*.json file" >&2
+            exit 2
+          fi
+          echo "data_file=$DATA_FILE" >> "$GITHUB_OUTPUT"
+          echo "dry_run=$DRY_RUN" >> "$GITHUB_OUTPUT"
+      - name: Validate reviewed input
+        run: go run ./cmd/catalogctl validate "${{ steps.inputs.outputs.data_file }}"
       - name: Build immutable assets
-        env:
-          DATA_FILE: ${{ inputs.data_file }}
         run: |
-          go run ./cmd/catalogctl build "$DATA_FILE" catalog-v1.json
+          go run ./cmd/catalogctl build "${{ steps.inputs.outputs.data_file }}" catalog-v1.json
           go run ./cmd/catalogctl latest catalog-v1.json catalog-v1.json latest.json
           sha256sum catalog-v1.json latest.json
+      - name: Guard sequence monotonicity
+        id: guard
+        env:
+          DRY_RUN: ${{ steps.inputs.outputs.dry_run }}
+          SKIP_GUARD: ${{ inputs.skip_sequence_guard }}
+        run: |
+          if test "$DRY_RUN" = true; then
+            echo "should_publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Bootstrap escape hatch: manual dispatch may skip the guard when
+          # the published pointer does not exist yet. Push events always run
+          # the guard.
+          if test "$SKIP_GUARD" = true; then
+            echo "sequence guard skipped by explicit request"
+            echo "should_publish=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Compare against the currently published pointer. This is a
+          # monotonicity guard only; every real publication still verifies
+          # signatures and exact bytes end to end. The guard fails closed:
+          # if the pointer cannot be fetched after retries, refuse to publish
+          # rather than risk publishing a regressed sequence.
+          published=""
+          for attempt in 1 2 3; do
+            published="$(curl -fsSL https://github.com/fishandsheep/jkv-catalog/releases/download/catalog-latest/latest.json || true)"
+            if test -n "$published"; then break; fi
+            sleep 5
+          done
+          if test -z "$published"; then
+            echo "cannot fetch published catalog-latest/latest.json after 3 attempts; refusing to publish blindly" >&2
+            exit 1
+          fi
+          published_sequence="$(jq -er '.sequence' <<<"$published")"
+          published_hash="$(jq -er '.snapshot_sha256' <<<"$published")"
+          new_sequence="$(jq -er '.sequence' latest.json)"
+          new_hash="$(jq -er '.snapshot_sha256' latest.json)"
+          if test "$new_sequence" -lt "$published_sequence"; then
+            echo "sequence regression: new $new_sequence < published $published_sequence" >&2
+            exit 1
+          fi
+          if test "$new_sequence" -eq "$published_sequence"; then
+            if test "$new_hash" = "$published_hash"; then
+              echo "sequence $new_sequence already published with identical bytes; nothing to do"
+              echo "should_publish=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "sequence $new_sequence already published with different bytes; bump the sequence" >&2
+            exit 1
+          fi
+          echo "should_publish=true" >> "$GITHUB_OUTPUT"
       - name: Sign assets
         env:
           CATALOG_PRIVATE_KEY: ${{ secrets.CATALOG_ED25519_PRIVATE_KEY_BASE64 }}
@@ -65,7 +135,7 @@ jobs:
           rm -f private-key.base64
           sha256sum catalog-v1.json catalog-v1.json.sig latest.json latest.json.sig
       - name: Create and verify immutable GitHub draft
-        if: ${{ !inputs.dry_run }}
+        if: steps.guard.outputs.should_publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -83,7 +153,7 @@ jobs:
           cmp catalog-v1.json github-immutable/catalog-v1.json
           cmp catalog-v1.json.sig github-immutable/catalog-v1.json.sig
       - name: Create and verify immutable CNB draft
-        if: ${{ !inputs.dry_run }}
+        if: steps.guard.outputs.should_publish == 'true'
         env:
           CNB_TOKEN: ${{ secrets.CNB_CATALOG_TOKEN }}
           CNB_REPOSITORY: ${{ vars.CNB_CATALOG_REPOSITORY }}
@@ -143,7 +213,7 @@ jobs:
           verify_cnb_asset catalog-v1.json.sig "$release_after_upload"
           printf '%s' "$release_id" > cnb-immutable-release-id
       - name: Update and verify both latest pointers
-        if: ${{ !inputs.dry_run }}
+        if: steps.guard.outputs.should_publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           CNB_TOKEN: ${{ secrets.CNB_CATALOG_TOKEN }}
@@ -208,7 +278,7 @@ jobs:
           latest_published="$(curl -fsS "$api/$release_id" -H "Authorization: Bearer $CNB_TOKEN" -H 'Accept: application/vnd.cnb.api+json')"
           test "$(jq -er '.draft' <<<"$latest_published")" = false
       - name: Publish immutable releases
-        if: ${{ !inputs.dry_run }}
+        if: steps.guard.outputs.should_publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           CNB_TOKEN: ${{ secrets.CNB_CATALOG_TOKEN }}
@@ -226,7 +296,7 @@ jobs:
           test "$(jq -er '.draft' <<<"$published")" = false
           gh release edit "$(jq -r '.release_tag' latest.json)" --draft=false
       - name: Verify public GitHub and CNB bytes
-        if: ${{ !inputs.dry_run }}
+        if: steps.guard.outputs.should_publish == 'true'
         env:
           CNB_CATALOG_BASE_URL: ${{ vars.CNB_CATALOG_BASE_URL }}
           GH_TOKEN: ${{ github.token }}
