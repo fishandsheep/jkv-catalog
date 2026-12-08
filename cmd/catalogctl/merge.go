@@ -184,10 +184,13 @@ func sortVendors(defaultVendor string, vendors []snapshot.Vendor) {
 }
 
 // sortReleasesNewestFirst orders releases numerically descending; the client
-// takes releases[0] as latest.
+// takes releases[0] as latest. Textual tie-break keeps output deterministic.
 func sortReleasesNewestFirst(releases []snapshot.Release) {
 	sort.SliceStable(releases, func(left, right int) bool {
-		return provider.CompareNumericVersions(releases[left].Version, releases[right].Version) > 0
+		if order := provider.CompareNumericVersions(releases[left].Version, releases[right].Version); order != 0 {
+			return order > 0
+		}
+		return releases[left].Version > releases[right].Version
 	})
 }
 
