@@ -105,7 +105,7 @@ func (source FlatArchive) Discover(ctx context.Context, platform Platform) ([]Di
 		out = append(out, release)
 	}
 	if source.ChecksumBaseURL != "" {
-		if err := attachUpstreamChecksums(ctx, fetch, source.ChecksumBaseURL, out); err != nil {
+		if err := attachDistributionChecksums(ctx, fetch, source.ChecksumBaseURL, out); err != nil {
 			return nil, err
 		}
 	}
@@ -113,9 +113,12 @@ func (source FlatArchive) Discover(ctx context.Context, platform Platform) ([]Di
 	return out, nil
 }
 
-// attachUpstreamChecksums fills the SHA-256 for each artifact from
-// `<ChecksumBaseURL><file name>.sha256`, deduplicated per file name.
-func attachUpstreamChecksums(ctx context.Context, fetch *fetcher, checksumBaseURL string, out []Discovery) error {
+// attachDistributionChecksums fills the SHA-256 for each artifact from
+// `<ChecksumBaseURL><file name>.sha256`, deduplicated per file name. The base
+// URL must name the artifact's upstream distribution host (today: Gradle's
+// services.gradle.org) because the digest is labeled "upstream"; never point
+// this at a mirror, which would mislabel the value's origin.
+func attachDistributionChecksums(ctx context.Context, fetch *fetcher, checksumBaseURL string, out []Discovery) error {
 	names := make([]string, 0, len(out))
 	seen := map[string]bool{}
 	for _, item := range out {

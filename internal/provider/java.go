@@ -3,6 +3,7 @@ package provider
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"net/http"
 	"net/url"
@@ -53,7 +54,8 @@ func (source Temurin) Discover(ctx context.Context, platform Platform) ([]Discov
 		base := fmt.Sprintf("%s%s/jdk/%s/%s/", source.BaseURL, major, platform.Arch, osName)
 		body, err := fetch.get(ctx, base)
 		if err != nil {
-			if strings.Contains(err.Error(), "HTTP 404") {
+			var status *statusError
+			if errors.As(err, &status) && status.status == http.StatusNotFound {
 				continue
 			}
 			return nil, err

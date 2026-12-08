@@ -16,6 +16,11 @@ on:
         required: true
         default: true
         type: boolean
+      skip_sequence_guard:
+        description: Bootstrap escape hatch - skip the monotonicity guard (manual dispatch only)
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -71,18 +76,34 @@ jobs:
         id: guard
         env:
           DRY_RUN: ${{ steps.inputs.outputs.dry_run }}
+          SKIP_GUARD: ${{ inputs.skip_sequence_guard }}
         run: |
           if test "$DRY_RUN" = true; then
             echo "should_publish=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          # Compare against the currently published pointer. This is a
-          # monotonicity guard only; every real publication still verifies
-          # signatures and exact bytes end to end.
-          published="$(curl -fsSL https://github.com/fishandsheep/jkv-catalog/releases/download/catalog-latest/latest.json || true)"
-          if test -z "$published"; then
+          # Bootstrap escape hatch: manual dispatch may skip the guard when
+          # the published pointer does not exist yet. Push events always run
+          # the guard.
+          if test "$SKIP_GUARD" = true; then
+            echo "sequence guard skipped by explicit request"
             echo "should_publish=true" >> "$GITHUB_OUTPUT"
             exit 0
+          fi
+          # Compare against the currently published pointer. This is a
+          # monotonicity guard only; every real publication still verifies
+          # signatures and exact bytes end to end. The guard fails closed:
+          # if the pointer cannot be fetched after retries, refuse to publish
+          # rather than risk publishing a regressed sequence.
+          published=""
+          for attempt in 1 2 3; do
+            published="$(curl -fsSL https://github.com/fishandsheep/jkv-catalog/releases/download/catalog-latest/latest.json || true)"
+            if test -n "$published"; then break; fi
+            sleep 5
+          done
+          if test -z "$published"; then
+            echo "cannot fetch published catalog-latest/latest.json after 3 attempts; refusing to publish blindly" >&2
+            exit 1
           fi
           published_sequence="$(jq -er '.sequence' <<<"$published")"
           published_hash="$(jq -er '.snapshot_sha256' <<<"$published")"

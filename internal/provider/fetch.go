@@ -113,7 +113,7 @@ func (f *fetcher) getOnce(ctx context.Context, rawURL string) ([]byte, error) {
 	}
 	defer response.Body.Close()
 	if response.StatusCode < 200 || response.StatusCode >= 300 {
-		return nil, fmt.Errorf("get %s: HTTP %s", rawURL, response.Status)
+		return nil, &statusError{status: response.StatusCode, url: rawURL}
 	}
 	return io.ReadAll(io.LimitReader(response.Body, 16<<20))
 }
@@ -132,15 +132,29 @@ func sleep(ctx context.Context, delay time.Duration) error {
 	}
 }
 
-// transient reports whether an error may succeed on retry. HTTP 404 and other
-// client errors are definitive; timeouts, resets, and 5xx are transient.
+// statusError carries an HTTP status so retry policy can classify it without
+// fragile string matching. Error() keeps "HTTP <status>" (which callers match
+// on, for example Temurin's 404-continue) plus the URL for debuggability.
+type statusError struct {
+	status int
+	url    string
+}
+
+func (e *statusError) Error() string {
+	return fmt.Sprintf("get %s: HTTP %d", e.url, e.status)
+}
+
+// transient reports whether an error may succeed on retry: transport failures,
+// request timeouts (408), rate limits (429), and server errors are transient;
+// all other client errors are definitive answers.
 func transient(err error) bool {
-	if err == nil {
-		return false
-	}
-	message := err.Error()
-	if strings.Contains(message, "HTTP 4") {
-		return false
+	var status *statusError
+	if errors.As(err, &status) {
+		switch status.status {
+		case http.StatusRequestTimeout, http.StatusTooManyRequests:
+			return true
+		}
+		return status.status >= 500
 	}
 	return true
 }

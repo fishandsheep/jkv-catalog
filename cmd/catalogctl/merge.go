@@ -30,7 +30,20 @@ func mergeSnapshots(existing, generated snapshot.Snapshot) snapshot.Snapshot {
 			out.Candidates = append(out.Candidates, generatedCandidate)
 			continue
 		}
+		delete(existingCandidates, generatedCandidate.Name)
 		out.Candidates = append(out.Candidates, mergeCandidate(existingCandidate, generatedCandidate))
+	}
+	// Retain reviewed candidates that generation no longer produces (for
+	// example if an entry is removed from initialCandidates) so a code change
+	// never silently deletes reviewed tools. check --prune remains the only
+	// removal mechanism.
+	remaining := make([]string, 0, len(existingCandidates))
+	for name := range existingCandidates {
+		remaining = append(remaining, name)
+	}
+	sort.Strings(remaining)
+	for _, name := range remaining {
+		out.Candidates = append(out.Candidates, existingCandidates[name])
 	}
 	return out
 }
@@ -173,6 +186,9 @@ func containsVersion(releases []snapshot.Release, version string) bool {
 // sortVendors places the default vendor first, then the rest alphabetically.
 func sortVendors(defaultVendor string, vendors []snapshot.Vendor) {
 	sort.SliceStable(vendors, func(left, right int) bool {
+		if left == right {
+			return false
+		}
 		if vendors[left].Name == defaultVendor {
 			return true
 		}
