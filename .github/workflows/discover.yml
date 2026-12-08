@@ -31,7 +31,7 @@ jobs:
           SOURCE_COMMIT: ${{ github.sha }}
         run: |
           set -e
-          sequence="$(jq -er '.sequence + 1' data/catalog-input.json)"
+          sequence="$(jq -er '(.sequence // error) + 1' data/catalog-input.json)"
           published_at="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           # 1. Discover fresh versions from reviewed mirrors.
           go run ./cmd/catalogctl assemble "$sequence" "$published_at" "$SOURCE_COMMIT" generated.json
@@ -50,7 +50,7 @@ jobs:
           go run ./cmd/catalogctl check -o final.json --prune --concurrency 12 \
             --report check-report.md checksummed.json
           go run ./cmd/catalogctl validate final.json
-          go run ./cmd/catalogctl diff data/catalog-input.json final.json > diff-report.md || true
+          go run ./cmd/catalogctl diff data/catalog-input.json final.json > diff-report.md
           jq -S 'del(.sequence, .published_at, .source_commit)' data/catalog-input.json > current-semantic.json
           jq -S 'del(.sequence, .published_at, .source_commit)' final.json > final-semantic.json
           if cmp -s current-semantic.json final-semantic.json; then
@@ -95,13 +95,29 @@ jobs:
               exit 1
             fi
           else
-            if ! gh pr create --repo "$REPOSITORY" --base main --head "$BRANCH" \
-              --title 'data: refresh discovered catalog' --body-file pr-body.md; then
+            created_url="$(gh pr create --repo "$REPOSITORY" --base main --head "$BRANCH" \
+              --title 'data: refresh discovered catalog' --body-file pr-body.md)" || {
               echo '::error::无法创建 rolling review PR。请在 Settings > Actions > General 开启 Allow GitHub Actions to create and approve pull requests，或配置具备 contents:write 与 pull_requests:write 的 CATALOG_DISCOVERY_TOKEN。'
               exit 1
-            fi
+            }
+            # gh pr create prints the PR URL; the number is its last path segment.
+            pr="${created_url##*/}"
+            pr="${pr%%$'\r'}"
+            case "$pr" in
+              ''|*[!0-9]*)
+                if ! pr="$(gh pr list --repo "$REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')" || test -z "$pr"; then
+                  echo '::error::创建 PR 后无法读取 PR 编号，自动合并未启用。'
+                  exit 1
+                fi
+                ;;
+            esac
           fi
           # Auto-merge once CI passes and there are no conflicts. The push to
-          # main (data/**) triggers Publish catalog automatically; no manual
-          # dispatch or PAT escalation required.
+          # main (data/**) triggers Publish catalog automatically.
+          #
+          # Token note: pushes caused by the built-in GITHUB_TOKEN do not
+          # trigger further workflow runs (GitHub suppresses them), so this
+          # chain relies on CATALOG_DISCOVERY_TOKEN (a PAT/App token) being
+          # configured — as it is today. With only GITHUB_TOKEN the PR is
+          # still created but publication must then be dispatched manually.
           gh pr merge "$pr" --repo "$REPOSITORY" --auto --squash

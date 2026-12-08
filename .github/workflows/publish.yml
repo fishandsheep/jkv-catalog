@@ -50,7 +50,7 @@ jobs:
           DRY_RUN="${DRY_RUN:-false}"
           case "$DATA_FILE" in
             data/*.json) test -f "$DATA_FILE" ;;
-            fixtures/*.json) test -f "$DATA_FILE";;
+            fixtures/*.json) test -f "$DATA_FILE" ;;
             *) echo "data_file must be a JSON file below data/ or fixtures/" >&2; exit 2 ;;
           esac
           # Real publications always come from the reviewed data file.

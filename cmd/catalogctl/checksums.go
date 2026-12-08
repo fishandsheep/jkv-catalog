@@ -54,7 +54,6 @@ func runChecksums(args []string, stdout, stderr io.Writer) int {
 	client := &http.Client{Timeout: time.Duration(*timeoutSeconds) * time.Second}
 	digests, stats := computeChecksums(context.Background(), client, urls, *concurrency, *maxFileBytes, *maxTotalBytes)
 	applyComputedChecksums(&value, digests)
-
 	// Surface failures so CI logs name the exact URLs that need attention.
 	for _, rawURL := range urls {
 		if digests[rawURL] == "" {
@@ -138,7 +137,7 @@ func computeChecksums(ctx context.Context, client *http.Client, urls []string, c
 			case err != nil:
 				stats.failed++
 			default:
-				spent += size
+				atomic.AddInt64(&spent, size)
 				stats.bytes += size
 				stats.computed++
 				digests[rawURL] = digest
