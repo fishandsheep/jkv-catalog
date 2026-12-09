@@ -169,8 +169,12 @@ verified live at least weekly; every published snapshot must be client-parseable
     trigger replaced dispatch) — no action needed.
   - Consider adding candidates (Kotlin? SBT? JDK vendors: Microsoft OpenJDK,
     Corretto via API) — product decision, keep small and reviewed.
-  - Client-side sha512 support would unlock Apache-tool checksums; coordinate
-    releases (`min_client_version` bump).
+  - sha512 flip (WAITING ON CLIENT, catalog side ready): validator/schema
+    accept sha256|sha512; `assemble --apache-sha512` (default off) harvests
+    Apache `.sha512` for maven/ant/jmeter/tomcat. Ungated upstream sha256
+    already shipped for groovy + spring-boot-cli (PR #46, sequence 25 at
+    100% coverage). Flip = ship client with sha512 support → adoption →
+    raise `min_client_version` → enable the flag in discover.yml.
   - Snapshot compression/subsetting if catalog grows past ~2 MiB.
 
 ## 7. Verification checklist for any change here
