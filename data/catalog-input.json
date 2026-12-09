@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "sequence": 25,
-  "published_at": "2026-12-09T00:32:25Z",
-  "source_commit": "c62eaf865a08f6b6e762e0f4d0514ddb2966e5e8",
-  "min_client_version": "0.0.1",
+  "sequence": 26,
+  "published_at": "2026-12-09T01:04:41Z",
+  "source_commit": "6cc18ed9c0f4b5a89e88c3ef9e2e5077d9c26937",
+  "min_client_version": "0.0.5",
   "candidates": [
     {
       "name": "java",
@@ -1008,9 +1008,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1024,9 +1025,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1040,9 +1042,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1056,9 +1059,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1072,9 +1076,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip.sha512"
                   }
                 },
                 {
@@ -1088,9 +1093,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip.sha512"
                   }
                 }
               ]
@@ -1111,9 +1117,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "831a8591fe20c8243b1dbe7d71e3244f31d1665b0804b2e825e38cbbe5ce0cafb8338851f90780735568773e0a6cd07bbec107cda0b896b008b861075358b6f6",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1127,9 +1134,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "831a8591fe20c8243b1dbe7d71e3244f31d1665b0804b2e825e38cbbe5ce0cafb8338851f90780735568773e0a6cd07bbec107cda0b896b008b861075358b6f6",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1143,9 +1151,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "831a8591fe20c8243b1dbe7d71e3244f31d1665b0804b2e825e38cbbe5ce0cafb8338851f90780735568773e0a6cd07bbec107cda0b896b008b861075358b6f6",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1159,9 +1168,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "80ffca22aed9e8b9713a232f3394fd81d7f20322df75efdb2b047dbd3e3a23bb",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "831a8591fe20c8243b1dbe7d71e3244f31d1665b0804b2e825e38cbbe5ce0cafb8338851f90780735568773e0a6cd07bbec107cda0b896b008b861075358b6f6",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -1175,9 +1185,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ed41650d42485cfc243fad22158caf9cbb5dc408ce7a09ddb94dd42a019de929ca43065bfa450612cf12bf78b5cafa3884b96c090de326ff590448c933454af3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip.sha512"
                   }
                 },
                 {
@@ -1191,9 +1202,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ed41650d42485cfc243fad22158caf9cbb5dc408ce7a09ddb94dd42a019de929ca43065bfa450612cf12bf78b5cafa3884b96c090de326ff590448c933454af3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.zip.sha512"
                   }
                 }
               ]
@@ -20866,9 +20878,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "c510d744876d8da48dabc9495b023b6ec5284a0f18b40ee50d98ce099e791ca5c73e3cd4c80d3c90d3efc03f9620be43aad0a373ed47198284f7e3373e0db2c3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -20882,9 +20895,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "c510d744876d8da48dabc9495b023b6ec5284a0f18b40ee50d98ce099e791ca5c73e3cd4c80d3c90d3efc03f9620be43aad0a373ed47198284f7e3373e0db2c3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -20898,9 +20912,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "c510d744876d8da48dabc9495b023b6ec5284a0f18b40ee50d98ce099e791ca5c73e3cd4c80d3c90d3efc03f9620be43aad0a373ed47198284f7e3373e0db2c3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -20914,9 +20929,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "b45db2fdd76d639301550930d33dd7bc672c9d4fdea0fe8cfd2e6a3518388d59",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "c510d744876d8da48dabc9495b023b6ec5284a0f18b40ee50d98ce099e791ca5c73e3cd4c80d3c90d3efc03f9620be43aad0a373ed47198284f7e3373e0db2c3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -20930,9 +20946,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "f86d7b263bc7c6903a91532943f1c8ecccc17dd999851a796617e79795908d7a666cbe999b9ecf06735cc7e830f50dca9f49b37bb5f6f02a0a3803cd22b558b0",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.zip.sha512"
                   }
                 },
                 {
@@ -20946,9 +20963,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.10.18-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "f86d7b263bc7c6903a91532943f1c8ecccc17dd999851a796617e79795908d7a666cbe999b9ecf06735cc7e830f50dca9f49b37bb5f6f02a0a3803cd22b558b0",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.18-bin.zip.sha512"
                   }
                 }
               ]
@@ -20969,9 +20987,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "8d542a7a636a491e76170148881b6f413f4564aad1ab034f426bd946be93382001862bd6c60865aa2b57b39b9633e0181fe8997dd6323123aaf76b410ec4a366",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -20985,9 +21004,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "8d542a7a636a491e76170148881b6f413f4564aad1ab034f426bd946be93382001862bd6c60865aa2b57b39b9633e0181fe8997dd6323123aaf76b410ec4a366",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -21001,9 +21021,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "8d542a7a636a491e76170148881b6f413f4564aad1ab034f426bd946be93382001862bd6c60865aa2b57b39b9633e0181fe8997dd6323123aaf76b410ec4a366",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -21017,9 +21038,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "7db54556acf6d5654bf3e2882e3ff45220dea689160ac2e5964ac94635843df8",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "8d542a7a636a491e76170148881b6f413f4564aad1ab034f426bd946be93382001862bd6c60865aa2b57b39b9633e0181fe8997dd6323123aaf76b410ec4a366",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.tar.gz.sha512"
                   }
                 },
                 {
@@ -21033,9 +21055,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a815d3f323efa30db3451cc7c6d111ef343bbe2738e23161dbee1cbbeecf5b9a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "b9324cffeb5b113fa289126db1408b9a0125757b598d763f076fc5deec97fb43f27979974cadcac79b6573d84dcb2d1d5bf59b7972fb2abe5ed3d9fed445b04e",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.zip.sha512"
                   }
                 },
                 {
@@ -21049,9 +21072,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/ant/binaries/apache-ant-1.9.16-bin.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a815d3f323efa30db3451cc7c6d111ef343bbe2738e23161dbee1cbbeecf5b9a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "b9324cffeb5b113fa289126db1408b9a0125757b598d763f076fc5deec97fb43f27979974cadcac79b6573d84dcb2d1d5bf59b7972fb2abe5ed3d9fed445b04e",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/ant/binaries/apache-ant-1.9.16-bin.zip.sha512"
                   }
                 }
               ]
@@ -21540,9 +21564,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 },
                 {
@@ -21556,9 +21581,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 },
                 {
@@ -21572,9 +21598,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 },
                 {
@@ -21588,9 +21615,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 },
                 {
@@ -21604,9 +21632,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 },
                 {
@@ -21620,9 +21649,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/jmeter/binaries/apache-jmeter-5.6.3.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "1977a9c9e366a35441d37f7ec45bbbb6c520e44231ce0e44045e68a080ee3770",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "387fadca903ee0aa30e3f2115fdfedb3898b102e6b9fe7cc3942703094bd2e65b235df2b0c6d0d3248e74c9a7950a36e42625fd74425368342c12e40b0163076",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.zip.sha512"
                   }
                 }
               ]
@@ -21659,9 +21689,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "52d494ecbae8359a086cca3cf5c378ca1fbecd226d1faa15df9d6c43947edbdaf392e56526ab14806628f97b014063f3849f11de6df61727c1a359eb5f2feec3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz.sha512"
                   }
                 },
                 {
@@ -21675,9 +21706,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "52d494ecbae8359a086cca3cf5c378ca1fbecd226d1faa15df9d6c43947edbdaf392e56526ab14806628f97b014063f3849f11de6df61727c1a359eb5f2feec3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz.sha512"
                   }
                 },
                 {
@@ -21691,9 +21723,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "52d494ecbae8359a086cca3cf5c378ca1fbecd226d1faa15df9d6c43947edbdaf392e56526ab14806628f97b014063f3849f11de6df61727c1a359eb5f2feec3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz.sha512"
                   }
                 },
                 {
@@ -21707,9 +21740,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "52d494ecbae8359a086cca3cf5c378ca1fbecd226d1faa15df9d6c43947edbdaf392e56526ab14806628f97b014063f3849f11de6df61727c1a359eb5f2feec3",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz.sha512"
                   }
                 },
                 {
@@ -21723,9 +21757,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c7dace8a2bb1b035646adaec4726550fa53196274e21057b4bf8a95e9267cc54",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "808d0d26ab6a7d32af910e4764c50776ea0c92d6d172d89957a07981b43384f5a08aa2a00c692eb1e33ea8d947d8737707d73303a6d1fea46b7d075054c8c87b",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip.sha512"
                   }
                 },
                 {
@@ -21739,9 +21774,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c7dace8a2bb1b035646adaec4726550fa53196274e21057b4bf8a95e9267cc54",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "808d0d26ab6a7d32af910e4764c50776ea0c92d6d172d89957a07981b43384f5a08aa2a00c692eb1e33ea8d947d8737707d73303a6d1fea46b7d075054c8c87b",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip.sha512"
                   }
                 }
               ]
@@ -21762,9 +21798,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "be277ce58876a584653f980fd695c82e6708029f05fc7ad9fcfbdcede3836ae6ffa4f858eac26de6ff938f130f31158be8a54b5f546393ea1ad5da0cd202873c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz.sha512"
                   }
                 },
                 {
@@ -21778,9 +21815,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "be277ce58876a584653f980fd695c82e6708029f05fc7ad9fcfbdcede3836ae6ffa4f858eac26de6ff938f130f31158be8a54b5f546393ea1ad5da0cd202873c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz.sha512"
                   }
                 },
                 {
@@ -21794,9 +21832,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "be277ce58876a584653f980fd695c82e6708029f05fc7ad9fcfbdcede3836ae6ffa4f858eac26de6ff938f130f31158be8a54b5f546393ea1ad5da0cd202873c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz.sha512"
                   }
                 },
                 {
@@ -21810,9 +21849,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "227dd22bb67bcc49431ce4f53cce230ee65859bf501daada293c794a9c9e72f3",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "be277ce58876a584653f980fd695c82e6708029f05fc7ad9fcfbdcede3836ae6ffa4f858eac26de6ff938f130f31158be8a54b5f546393ea1ad5da0cd202873c",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.tar.gz.sha512"
                   }
                 },
                 {
@@ -21826,9 +21866,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f481261ff5bb8367740927ce45fba82c25dccf534a5936135f29380e99e5d649",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "b2cc4c3f65f4f3f13793df2b9c6cfc1fc4f7062ee3aae7ed388e3bf254ade0ed40794f4f50b3603a04ad617767c2fa44c9210979aa5231973f37e7621c9ce177",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip.sha512"
                   }
                 },
                 {
@@ -21842,9 +21883,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f481261ff5bb8367740927ce45fba82c25dccf534a5936135f29380e99e5d649",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "b2cc4c3f65f4f3f13793df2b9c6cfc1fc4f7062ee3aae7ed388e3bf254ade0ed40794f4f50b3603a04ad617767c2fa44c9210979aa5231973f37e7621c9ce177",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.29/bin/apache-tomcat-11.0.29.zip.sha512"
                   }
                 }
               ]
@@ -21865,9 +21907,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
                   }
                 },
                 {
@@ -21881,9 +21924,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
                   }
                 },
                 {
@@ -21897,9 +21941,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
                   }
                 },
                 {
@@ -21913,9 +21958,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "c5975715d22c909ebef0934669623c404414f66f35a4045cd00bb6f99e456ecf",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
                   }
                 },
                 {
@@ -21929,9 +21975,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "6786ffd97dc0d3f7776bd0aa4ae3dcf9a2e0f77c92414e72579bfe36271a50b1",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "43198b4bd591a681b9effb7795de3f7b07ecc2b2d8c0158a1f8bcf0182bda4f6ca566c61e49371d81d6dcc73b518e18aaa711d5498b05fcc617659e45d96db1e",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip.sha512"
                   }
                 },
                 {
@@ -21945,9 +21992,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "6786ffd97dc0d3f7776bd0aa4ae3dcf9a2e0f77c92414e72579bfe36271a50b1",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "43198b4bd591a681b9effb7795de3f7b07ecc2b2d8c0158a1f8bcf0182bda4f6ca566c61e49371d81d6dcc73b518e18aaa711d5498b05fcc617659e45d96db1e",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip.sha512"
                   }
                 }
               ]
@@ -21968,9 +22016,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
                   }
                 },
                 {
@@ -21984,9 +22033,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
                   }
                 },
                 {
@@ -22000,9 +22050,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
                   }
                 },
                 {
@@ -22016,9 +22067,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "a9341c2ed0639896eb0760320c42430a303bef917f83ff3e6f16046f3ae2af79",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
                   }
                 },
                 {
@@ -22032,9 +22084,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "4fe3a757001f3f591a3036cb4a43e34038351deee6403e0eb14bc39b228c9116",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "018fca94e41e75ac74891a55894bd94f662bc838ad92a443937c169c0b1dc5617b69ceffb4e1c9f0648c4d9e5b1da7cb5f06c3ff6daab7e305fffc955f607ed4",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip.sha512"
                   }
                 },
                 {
@@ -22048,9 +22101,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "4fe3a757001f3f591a3036cb4a43e34038351deee6403e0eb14bc39b228c9116",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "018fca94e41e75ac74891a55894bd94f662bc838ad92a443937c169c0b1dc5617b69ceffb4e1c9f0648c4d9e5b1da7cb5f06c3ff6daab7e305fffc955f607ed4",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip.sha512"
                   }
                 }
               ]
@@ -22071,9 +22125,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "925e4fefe25b2ecccd032acd0b4cb1b506455037ed0f8b0e51824bed839c5e92bf5e58982b990d2fdcbc790bcda1a533db7faffb325f8a7baee939fc8ae871c1",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz.sha512"
                   }
                 },
                 {
@@ -22087,9 +22142,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "925e4fefe25b2ecccd032acd0b4cb1b506455037ed0f8b0e51824bed839c5e92bf5e58982b990d2fdcbc790bcda1a533db7faffb325f8a7baee939fc8ae871c1",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz.sha512"
                   }
                 },
                 {
@@ -22103,9 +22159,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "925e4fefe25b2ecccd032acd0b4cb1b506455037ed0f8b0e51824bed839c5e92bf5e58982b990d2fdcbc790bcda1a533db7faffb325f8a7baee939fc8ae871c1",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz.sha512"
                   }
                 },
                 {
@@ -22119,9 +22176,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "f217a5ba31336742d73eaf928ae020227e68da777103bf402a1951f3bd817f1a",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "925e4fefe25b2ecccd032acd0b4cb1b506455037ed0f8b0e51824bed839c5e92bf5e58982b990d2fdcbc790bcda1a533db7faffb325f8a7baee939fc8ae871c1",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.tar.gz.sha512"
                   }
                 },
                 {
@@ -22135,9 +22193,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5e928ef144865aa7d32d87766c391a9753f58a902d73fd043b6024944e092a30",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "cfe11a042e5c3acc02ca4715ef80f3de599980e46729556be08e2a4078a61c9fed625cc804b1660b3bdae43f0aa75090cd72cde3e934405234a4fa52624020bc",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip.sha512"
                   }
                 },
                 {
@@ -22151,9 +22210,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5e928ef144865aa7d32d87766c391a9753f58a902d73fd043b6024944e092a30",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "cfe11a042e5c3acc02ca4715ef80f3de599980e46729556be08e2a4078a61c9fed625cc804b1660b3bdae43f0aa75090cd72cde3e934405234a4fa52624020bc",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124.zip.sha512"
                   }
                 }
               ]
@@ -22174,9 +22234,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "64b1130e719399c0a409e6996081433b16af8d9c89266c7aaa9849af70a1815feca91e13896f5ccc41451dc5759716d1c84882682de955822c30509de102f290",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz.sha512"
                   }
                 },
                 {
@@ -22190,9 +22251,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "64b1130e719399c0a409e6996081433b16af8d9c89266c7aaa9849af70a1815feca91e13896f5ccc41451dc5759716d1c84882682de955822c30509de102f290",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz.sha512"
                   }
                 },
                 {
@@ -22206,9 +22268,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "64b1130e719399c0a409e6996081433b16af8d9c89266c7aaa9849af70a1815feca91e13896f5ccc41451dc5759716d1c84882682de955822c30509de102f290",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz.sha512"
                   }
                 },
                 {
@@ -22222,9 +22285,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "fc780a68520ff3af3f20f972bc03a39384c766ed686dd68593fa06d098eda437",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "64b1130e719399c0a409e6996081433b16af8d9c89266c7aaa9849af70a1815feca91e13896f5ccc41451dc5759716d1c84882682de955822c30509de102f290",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.tar.gz.sha512"
                   }
                 },
                 {
@@ -22238,9 +22302,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "cf33b2ba1414434c9008e42de31975c888d9cf3cc1228109b197793fab00f0f4",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "79a498d57c8ac5d704aebd5c2ea0aa2adaa3fa7c75149d007f1e33bc7ce79a30240d774d807b6cf3a63a4228cad847785ccd960c841580a2ecab5b30e5d68422",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip.sha512"
                   }
                 },
                 {
@@ -22254,9 +22319,10 @@
                   ],
                   "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip",
                   "checksum": {
-                    "algorithm": "sha256",
-                    "value": "cf33b2ba1414434c9008e42de31975c888d9cf3cc1228109b197793fab00f0f4",
-                    "source": "catalog-computed"
+                    "algorithm": "sha512",
+                    "value": "79a498d57c8ac5d704aebd5c2ea0aa2adaa3fa7c75149d007f1e33bc7ce79a30240d774d807b6cf3a63a4228cad847785ccd960c841580a2ecab5b30e5d68422",
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.123/bin/apache-tomcat-9.0.123.zip.sha512"
                   }
                 }
               ]
