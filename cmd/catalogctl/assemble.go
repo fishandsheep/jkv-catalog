@@ -29,6 +29,12 @@ var initialCandidates = []candidateMeta{
 	{"springboot", "Spring Boot CLI", "Spring Boot command line tool", "https://spring.io/projects/spring-boot", "SPRING_HOME", "spring"},
 }
 
+// minClientVersion is the oldest jkv release that understands every field the
+// discovery pipeline can emit. It tracks the sha512 flip: v0.0.5 is the first
+// release with end-to-end sha256|sha512 checksum support, and snapshots may
+// carry sha512 entries from the moment this floor was raised.
+const minClientVersion = "0.0.5"
+
 // discoverFunc resolves a candidate name to its reviewed discovery adapter.
 type discoverFunc func(candidate string) (provider.Discoverer, bool)
 
@@ -37,7 +43,7 @@ func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit st
 }
 
 func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, publishedAt, sourceCommit string, apacheSHA512 bool) ([]byte, error) {
-	value := snapshot.Snapshot{SchemaVersion: 1, Sequence: sequence, PublishedAt: publishedAt, SourceCommit: sourceCommit, MinClientVersion: "0.0.1"}
+	value := snapshot.Snapshot{SchemaVersion: 1, Sequence: sequence, PublishedAt: publishedAt, SourceCommit: sourceCommit, MinClientVersion: minClientVersion}
 	platforms := []provider.Platform{{OS: "linux", Arch: "x64"}, {OS: "linux", Arch: "aarch64"}, {OS: "darwin", Arch: "x64"}, {OS: "darwin", Arch: "aarch64"}, {OS: "windows", Arch: "x64"}, {OS: "windows", Arch: "aarch64"}}
 	for _, meta := range initialCandidates {
 		source, ok := discover(meta.name)
@@ -159,30 +165,35 @@ func artifactID(item provider.Discovery) string {
 }
 
 func runAssemble(args []string, stdout, stderr io.Writer) int {
-	if len(args) != 5 {
-		fmt.Fprintln(stderr, "usage: catalogctl assemble <sequence> <published-at> <source-commit> <output>")
+	// args[0] is the subcommand name; --apache-sha512 may appear anywhere,
+	// the rest must be the four positionals.
+	apacheSHA512 := false
+	positional := make([]string, 0, 4)
+	for _, arg := range args[1:] {
+		if arg == "--apache-sha512" {
+			apacheSHA512 = true
+			continue
+		}
+		positional = append(positional, arg)
+	}
+	if len(positional) != 4 {
+		fmt.Fprintln(stderr, "usage: catalogctl assemble [--apache-sha512] <sequence> <published-at> <source-commit> <output>")
 		return 2
 	}
-	sequence, err := strconv.ParseUint(args[1], 10, 64)
+	sequence, err := strconv.ParseUint(positional[0], 10, 64)
 	if err != nil || sequence == 0 {
 		fmt.Fprintln(stderr, "assemble: sequence must be positive")
 		return 2
 	}
-	apacheSHA512 := false
-	for _, arg := range args[:max(1, len(args)-4)] {
-		if arg == "--apache-sha512" {
-			apacheSHA512 = true
-		}
-	}
-	out, err := assemble(context.Background(), sequence, args[2], args[3], apacheSHA512)
+	out, err := assemble(context.Background(), sequence, positional[1], positional[2], apacheSHA512)
 	if err != nil {
 		fmt.Fprintf(stderr, "assemble: %v\n", err)
 		return 1
 	}
-	if err := os.WriteFile(args[4], out, 0o644); err != nil {
-		fmt.Fprintf(stderr, "write %s: %v\n", args[4], err)
+	if err := os.WriteFile(positional[3], out, 0o644); err != nil {
+		fmt.Fprintf(stderr, "write %s: %v\n", positional[3], err)
 		return 1
 	}
-	fmt.Fprintf(stdout, "assembled %s\n", args[4])
+	fmt.Fprintf(stdout, "assembled %s\n", positional[3])
 	return 0
 }

@@ -207,7 +207,7 @@ func usage(out io.Writer) {
 	fmt.Fprintln(out, "       catalogctl sign <payload> <key-id> <private-key-base64-file> <envelope.json>")
 	fmt.Fprintln(out, "       catalogctl verify <payload> <envelope> <key-id> <public-key-base64-file>")
 	fmt.Fprintln(out, "       catalogctl discover <candidate> <os> <arch>")
-	fmt.Fprintln(out, "       catalogctl assemble <sequence> <published-at> <source-commit> <output>")
+	fmt.Fprintln(out, "       catalogctl assemble [--apache-sha512] <sequence> <published-at> <source-commit> <output>")
 	fmt.Fprintln(out, "       catalogctl merge <existing.json> <generated.json> <output.json>")
 	fmt.Fprintln(out, "       catalogctl check <snapshot.json> [--prune] [-o out.json] [--report file.md] [--concurrency N]")
 	fmt.Fprintln(out, "       catalogctl diff <old.json> <new.json>")

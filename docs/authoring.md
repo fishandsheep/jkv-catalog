@@ -28,7 +28,7 @@ Release 身份是 `candidate + vendor + version`，`selector` 在 Candidate 内�
 - `mirror`：值来自镜像站自身提供的校验和文件（如 BiSheng 目录里的 `.sha256`），`source_url` 指向该文件。
 - `catalog-computed`：上游与镜像都不提供时，发布流水线下载归档后自行计算；此时不得提供 `source_url`，也不得宣称其为上游值。
 
-**关于 sha512（Apache 系工具）**：Apache 官方对 Maven/Ant/JMeter/Tomcat 只发布 `.sha512`（国内镜像会剥离校验和文件），这些工具当前由流水线自算 SHA-256 并如实标注 `catalog-computed`——它钉死"镜像当时提供的字节"，防后续篡改。切换到 Apache 官方 `.sha512`（`source: upstream`）需三件事协调：① 客户端已发布支持 sha256|sha512 的版本（jkv v0.0.5 起）；② 用户基本升级；③ 快照提升 `min_client_version` 并开始写入 sha512 条目。在此之前**不要向快照写入 sha512**——旧客户端会拒绝整个快照。能力已在发布端就绪（`catalogctl assemble --apache-sha512`，默认关闭）。
+**关于 sha512（Apache 系工具）**：Maven/Ant/JMeter/Tomcat 的上游只发布 `.sha512`，流水线经 `assemble --apache-sha512` 收割并标注 `source: upstream`、`source_url` 指向 archive.apache.org。**已于 2026-12-09 完成切换（sequence 26）**：客户端 jkv v0.0.5 起端到端支持 sha256|sha512（验证器与安装路径均按算法校验），快照 `min_client_version` 同步提升至 `0.0.5`。此前无真实用户，无需迁移。Groovy 与 Spring Boot CLI 的上游只提供 `.sha256`（或部分提供），继续走未门控的 sha256 收割，旧制品沿用 `catalog-computed`。
 
 **无需门控的上游 sha256**：Groovy（Apache archive 对 `.sha512` 缺失但对 `.sha256` 全量提供）与 Spring Boot CLI（Maven Central 对较新制品提供 `.sha256`）已由流水线自动收割 `upstream` sha256，对所有已发布客户端即时生效；Central 没有对应文件的旧制品沿用 `catalog-computed` 并经 merge 继承。
 
@@ -61,6 +61,6 @@ Release 身份是 `candidate + vendor + version`，`selector` 在 Candidate 内�
 4. `check --prune`：全量链接体检，仅移除确认 404/410 的制品。
 5. `diff`：生成 Markdown 变更摘要，连同链接体检报告写入滚动 review PR。
 
-另有一个默认关闭的开关：`assemble --apache-sha512` 为 Apache 系制品收割上游 `.sha512`；仅在客户端普及（见上）后于 discover.yml 中启用。
+另有一个已启用的开关：`assemble --apache-sha512` 为 Maven/Ant/JMeter/Tomcat 收割上游 `.sha512`（自 v0.0.5 切换起常开；关闭会让这些工具退回 `catalog-computed` sha256）。
 
 若语义有变化则推送 `bot/catalog-discovery` 并创建/更新 PR；CI 通过且无冲突时自动合并。合并产生的推送自动触发 Publish catalog（无需人工分发，也不再依赖 PAT 的 Actions 权限）。若使用内置 `GITHUB_TOKEN` 创建 PR，需要在仓库 `Settings > Actions > General > Workflow permissions` 开启 `Allow GitHub Actions to create and approve pull requests`；若仓库策略不允许，添加具备 `Contents: Read and write` 与 `Pull requests: Read and write` 的 `CATALOG_DISCOVERY_TOKEN`，workflow 会优先使用。

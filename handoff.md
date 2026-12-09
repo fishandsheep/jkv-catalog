@@ -169,12 +169,13 @@ verified live at least weekly; every published snapshot must be client-parseable
     trigger replaced dispatch) — no action needed.
   - Consider adding candidates (Kotlin? SBT? JDK vendors: Microsoft OpenJDK,
     Corretto via API) — product decision, keep small and reviewed.
-  - sha512 flip (WAITING ON CLIENT, catalog side ready): validator/schema
-    accept sha256|sha512; `assemble --apache-sha512` (default off) harvests
-    Apache `.sha512` for maven/ant/jmeter/tomcat. Ungated upstream sha256
-    already shipped for groovy + spring-boot-cli (PR #46, sequence 25 at
-    100% coverage). Flip = ship client with sha512 support → adoption →
-    raise `min_client_version` → enable the flag in discover.yml.
+  - sha512 flip (DONE 2026-12-09, sequence 26): jkv v0.0.5 shipped end-to-end
+    sha256|sha512 support; `min_client_version` raised to 0.0.5 and
+    `assemble --apache-sha512` enabled in discover.yml. Maven/ant/jmeter/
+    tomcat now carry upstream sha512; groovy/spring-boot-cli upstream sha256;
+    coverage 1304/1304 (100%). No users existed pre-flip, so no migration.
+    Also fixed `runAssemble` flag parsing (the `len(args)!=5` check rejected
+    `--apache-sha512` — would have failed Monday's cron).
   - Snapshot compression/subsetting if catalog grows past ~2 MiB.
 
 ## 7. Verification checklist for any change here

@@ -33,8 +33,10 @@ jobs:
           set -e
           sequence="$(jq -er '(.sequence // error) + 1' data/catalog-input.json)"
           published_at="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          # 1. Discover fresh versions from reviewed mirrors.
-          go run ./cmd/catalogctl assemble "$sequence" "$published_at" "$SOURCE_COMMIT" generated.json
+          # 1. Discover fresh versions from reviewed mirrors. --apache-sha512
+          #    is on since the v0.0.5 flip (min_client_version 0.0.5, client
+          #    accepts sha256|sha512 end to end).
+          go run ./cmd/catalogctl assemble --apache-sha512 "$sequence" "$published_at" "$SOURCE_COMMIT" generated.json
           # 2. Union with reviewed data so mirrors pruning old files never
           #    silently shrink the catalog.
           go run ./cmd/catalogctl merge data/catalog-input.json generated.json merged.json
