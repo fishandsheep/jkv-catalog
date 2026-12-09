@@ -19,12 +19,13 @@ type Platform struct {
 	Arch string
 }
 
-// Checksum records the SHA-256 of an artifact's exact bytes, with an honest
+// Checksum records the digest of an artifact's exact bytes, with an honest
 // account of where the value came from.
 type Checksum struct {
-	Value     string // 64 lowercase hex characters
+	Value     string // 64 (sha256) or 128 (sha512) lowercase hex characters
 	Source    string // "upstream", "mirror", or "catalog-computed"
 	SourceURL string // where the value was fetched from, when applicable
+	Algorithm string // "sha256" (default when empty) or "sha512"
 }
 
 type Discovery struct {
