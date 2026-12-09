@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sequence": 24,
-  "published_at": "2026-12-08T16:40:29Z",
-  "source_commit": "b3d60b62d43f6f00123b625fff9e2698ff75852d",
+  "sequence": 25,
+  "published_at": "2026-12-09T00:32:25Z",
+  "source_commit": "c62eaf865a08f6b6e762e0f4d0514ddb2966e5e8",
   "min_client_version": "0.0.1",
   "candidates": [
     {
@@ -715,7 +715,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "e471fe5a2c67a590042882868b7617e82d0453024db11aba1e808b98f0184197",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-25.0.5.1.6.2-linux-aarch64",
@@ -726,7 +731,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_aarch64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "4993a83c1ab22aad17fcdd9530aae3f46864e309f9a91a7240e4bf3e2c55de47",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-25.0.5.1.6.2-windows-x64",
@@ -737,7 +747,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/25.0.5.1.6%2B2/Alibaba_Dragonwell_Standard_25.0.5.1.6.2_x64_windows.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "e90e2022c1004a48c82bce766e7c035e0175c43fc8973a9646cd0983db66de41",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -755,7 +770,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "25b29a842bf2e342711e34c0dce39f78695b0fc73be96e6a3d483a01ca17f9ad",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-21.0.13.1.14.2-linux-aarch64",
@@ -766,7 +786,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_aarch64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "d1b20a5b46e63deabc89a7d46d8e4587a4a695cf35283f497b4fe83d3eb107d3",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-21.0.13.1.14.2-windows-x64",
@@ -777,7 +802,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/21.0.13.1.14%2B2/Alibaba_Dragonwell_Standard_21.0.13.1.14.2_x64_windows.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b84b4dbc39ae2ca2390cf4a47c0d0a3bbe1fff9746aab78344ba6f2ccb6fdbf6",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -795,7 +825,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "472bececfd3c265fd68b7977d111b2a4f37569bcc44e86a21dc7fea626e6f405",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-17.0.21.1.22.2-linux-aarch64",
@@ -806,7 +841,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_aarch64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "88759d9f3e32ff0a21cd2bd530533ffa9ba7fba9f696825fbe373be7641ba939",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-17.0.21.1.22.2-windows-x64",
@@ -817,7 +857,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/17.0.21.1.22%2B2/Alibaba_Dragonwell_Standard_17.0.21.1.22.2_x64_windows.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "052cb1a0d9293b4cbb564b0e2987b565176bf6cc05b4ed7fcb7b2147f840bfa4",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -835,7 +880,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2c4cee901a0c0e27baf0b64617feee27c735a1953675321b7d4ecd1c7daf628",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-11.0.33.1.29.1-linux-aarch64",
@@ -846,7 +896,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "43962e8216ffa1bc259079d27af8f0cecf0c0514e1c0983c2f611cf8ae62e874",
+                    "source": "catalog-computed"
+                  }
                 },
                 {
                   "artifact_id": "java-dragonwell-11.0.33.1.29.1-windows-x64",
@@ -857,7 +912,12 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip"
+                  "url": "https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.33.1.29%2B1/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "ebec8827a2f2032d524b8322dfcd8a01d6f7df00fddfb0b7e73f7cce280a96e5",
+                    "source": "catalog-computed"
+                  }
                 }
               ]
             },
@@ -21030,7 +21090,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 },
                 {
@@ -21046,7 +21107,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 },
                 {
@@ -21062,7 +21124,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 },
                 {
@@ -21078,7 +21141,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 },
                 {
@@ -21094,7 +21158,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 },
                 {
@@ -21110,7 +21175,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
                   }
                 }
               ]
@@ -21133,7 +21199,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 },
                 {
@@ -21149,7 +21216,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 },
                 {
@@ -21165,7 +21233,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 },
                 {
@@ -21181,7 +21250,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 },
                 {
@@ -21197,7 +21267,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 },
                 {
@@ -21213,7 +21284,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
                   }
                 }
               ]
@@ -21236,7 +21308,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 },
                 {
@@ -21252,7 +21325,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 },
                 {
@@ -21268,7 +21342,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 },
                 {
@@ -21284,7 +21359,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 },
                 {
@@ -21300,7 +21376,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 },
                 {
@@ -21316,7 +21393,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
                   }
                 }
               ]
@@ -21339,7 +21417,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 },
                 {
@@ -21355,7 +21434,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 },
                 {
@@ -21371,7 +21451,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 },
                 {
@@ -21387,7 +21468,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 },
                 {
@@ -21403,7 +21485,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 },
                 {
@@ -21419,7 +21502,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
                   }
                 }
               ]
@@ -21559,6 +21643,109 @@
           "name": "apache",
           "display_name": "Apache",
           "releases": [
+            {
+              "version": "11.0.30",
+              "selector": "11.0.30",
+              "support_tier": "beta",
+              "artifacts": [
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-linux-x64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
+                    "source": "catalog-computed"
+                  }
+                },
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-linux-aarch64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
+                    "source": "catalog-computed"
+                  }
+                },
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-darwin-x64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
+                    "source": "catalog-computed"
+                  }
+                },
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-darwin-aarch64",
+                  "archive_type": "tar.gz",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.tar.gz",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "254ffe90fbf244eab5190ba33536c08045aed4165c518dd25fd85eb71af6d486",
+                    "source": "catalog-computed"
+                  }
+                },
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-windows-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c7dace8a2bb1b035646adaec4726550fa53196274e21057b4bf8a95e9267cc54",
+                    "source": "catalog-computed"
+                  }
+                },
+                {
+                  "artifact_id": "tomcat-apache-11.0.30-windows-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-11/v11.0.30/bin/apache-tomcat-11.0.30.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "c7dace8a2bb1b035646adaec4726550fa53196274e21057b4bf8a95e9267cc54",
+                    "source": "catalog-computed"
+                  }
+                }
+              ]
+            },
             {
               "version": "11.0.29",
               "selector": "11.0.29",
@@ -22108,7 +22295,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 },
                 {
@@ -22124,7 +22312,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 },
                 {
@@ -22140,7 +22329,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 },
                 {
@@ -22156,7 +22346,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 },
                 {
@@ -22172,7 +22363,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 },
                 {
@@ -22188,7 +22380,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "53a9cff2508961e9b03c646b8e86b77db955ac06ec4658ce50e64a6eb784f271",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.2.0/spring-boot-cli-4.2.0-bin.zip.sha256"
                   }
                 }
               ]
@@ -22211,7 +22404,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 },
                 {
@@ -22227,7 +22421,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 },
                 {
@@ -22243,7 +22438,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 },
                 {
@@ -22259,7 +22455,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 },
                 {
@@ -22275,7 +22472,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 },
                 {
@@ -22291,7 +22489,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "06bd88d64ab9560e189fa9e62fa403492e8db5ee340fcb7b394e8890433580f1",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.1.3/spring-boot-cli-4.1.3-bin.zip.sha256"
                   }
                 }
               ]
@@ -22314,7 +22513,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 },
                 {
@@ -22330,7 +22530,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 },
                 {
@@ -22346,7 +22547,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 },
                 {
@@ -22362,7 +22564,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 },
                 {
@@ -22378,7 +22581,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 },
                 {
@@ -22394,7 +22598,8 @@
                   "checksum": {
                     "algorithm": "sha256",
                     "value": "2cd9782ff02303e7dc2578ce3fd79fd065081a50783171fee1f168c420b9b43f",
-                    "source": "catalog-computed"
+                    "source": "upstream",
+                    "source_url": "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-cli/4.0.10/spring-boot-cli-4.0.10-bin.zip.sha256"
                   }
                 }
               ]

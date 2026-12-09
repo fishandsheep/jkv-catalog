@@ -55,11 +55,19 @@ func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, p
 		if err != nil {
 			return nil, fmt.Errorf("discover %s: %w", meta.name, err)
 		}
+		// Ungated: upstream sha256 works with every released client and
+		// upgrades groovy/spring-boot-cli artifacts that mirror hosts cannot
+		// self-verify.
+		client := &http.Client{Timeout: 120 * time.Second}
+		for _, found := range perPlatform {
+			if err := provider.AttachUpstreamSHA256(ctx, client, provider.UpstreamApacheBase, provider.UpstreamCentralBase, found); err != nil {
+				return nil, fmt.Errorf("upstream sha256 for %s: %w", meta.name, err)
+			}
+		}
 		if apacheSHA512 && provider.IsApacheCandidate(meta.name) {
 			// Opt-in: sha512 entries are rejected by jkv clients older than
 			// the release that introduced checksum algorithms, so this stays
 			// off until min_client_version pacing allows the flip.
-			client := &http.Client{Timeout: 120 * time.Second}
 			for _, found := range perPlatform {
 				if err := provider.AttachApacheSHA512(ctx, client, provider.UpstreamApacheBase, found); err != nil {
 					return nil, fmt.Errorf("apache sha512 for %s: %w", meta.name, err)
