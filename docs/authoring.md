@@ -22,11 +22,13 @@ Release 身份是 `candidate + vendor + version`，`selector` 在 Candidate 内�
 
 ## 校验和与撤销
 
-每个 Artifact 应携带 SHA-256（`algorithm` 固定 `sha256`，`value` 为 64 位十六进制）。`source` 必须如实填写：
+每个 Artifact 应携带校验和：`algorithm` 支持 `sha256`（64 位十六进制）与 `sha512`（128 位十六进制），`source` 必须如实填写：
 
-- `upstream`：值来自上游发布的校验和文件（如 Gradle 官方 `.sha256`、Adoptium API），可同时提供 `source_url`。
+- `upstream`：值来自上游发布的校验和文件（如 Gradle 官方 `.sha256`、Adoptium API、Apache 官方 `.sha512`），可同时提供 `source_url`。
 - `mirror`：值来自镜像站自身提供的校验和文件（如 BiSheng 目录里的 `.sha256`），`source_url` 指向该文件。
 - `catalog-computed`：上游与镜像都不提供时，发布流水线下载归档后自行计算；此时不得提供 `source_url`，也不得宣称其为上游值。
+
+**关于 sha512（Apache 系工具）**：Apache 官方只发布 `.sha512`（国内镜像会剥离校验和文件），因此 Apache 系当前由流水线自算 SHA-256 并如实标注 `catalog-computed`——它钉死"镜像当时提供的字节"，防后续篡改。切换到 Apache 官方 `.sha512`（`source: upstream`）需三件事协调：① 客户端已发布支持 sha256|sha512 的版本（jkv v0.0.5 起）；② 用户基本升级；③ 快照提升 `min_client_version` 并开始写入 sha512 条目。在此之前**不要向快照写入 sha512**——旧客户端会拒绝整个快照。能力已在发布端就绪（`catalogctl assemble --apache-sha512`，默认关闭）。
 
 自动流水线每周对缺失校验和的制品补算（单文件默认上限 256 MiB，总量预算 4 GiB，超限的制品保持无校验和而不是猜测）。已发现恶意、错误或不可再安装的 Artifact 时，保留历史 Release，在新的 Snapshot 增加 `revocations` 项：写明旧 `artifact_id`、原因、时间和可选替代 Artifact ID（替代品不得同样已被撤销）。
 
@@ -53,7 +55,8 @@ Release 身份是 `candidate + vendor + version`，`selector` 在 Candidate 内�
 
 1. `assemble`：从已审核镜像发现最新稳定版本（并发、带重试）。
 2. `merge`：与已审核数据做并集——镜像下架的历史版本只要仍可下载就保留。
-3. `checksums`：为缺失 SHA-256 的制品补算并如实标注来源。
+3. `checksums`：为缺失校验和的制品补算并如实标注来源。
+4. `assemble --apache-sha512`（默认关闭）：为 Apache 系制品收割上游 `.sha512`；仅在客户端普及（见上）后启用。
 4. `check --prune`：全量链接体检，仅移除确认 404/410 的制品。
 5. `diff`：生成 Markdown 变更摘要，连同链接体检报告写入滚动 review PR。
 
