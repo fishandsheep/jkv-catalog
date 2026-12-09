@@ -5,10 +5,12 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"net/http"
 	"os"
 	"sort"
 	"strconv"
 	"strings"
+	"time"
 
 	"github.com/fishandsheep/jkv-catalog/internal/provider"
 	"github.com/fishandsheep/jkv-catalog/internal/snapshot"
@@ -30,11 +32,11 @@ var initialCandidates = []candidateMeta{
 // discoverFunc resolves a candidate name to its reviewed discovery adapter.
 type discoverFunc func(candidate string) (provider.Discoverer, bool)
 
-func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit string) ([]byte, error) {
-	return assembleWith(ctx, provider.Default, sequence, publishedAt, sourceCommit)
+func assemble(ctx context.Context, sequence uint64, publishedAt, sourceCommit string, apacheSHA512 bool) ([]byte, error) {
+	return assembleWith(ctx, provider.Default, sequence, publishedAt, sourceCommit, apacheSHA512)
 }
 
-func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, publishedAt, sourceCommit string) ([]byte, error) {
+func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, publishedAt, sourceCommit string, apacheSHA512 bool) ([]byte, error) {
 	value := snapshot.Snapshot{SchemaVersion: 1, Sequence: sequence, PublishedAt: publishedAt, SourceCommit: sourceCommit, MinClientVersion: "0.0.1"}
 	platforms := []provider.Platform{{OS: "linux", Arch: "x64"}, {OS: "linux", Arch: "aarch64"}, {OS: "darwin", Arch: "x64"}, {OS: "darwin", Arch: "aarch64"}, {OS: "windows", Arch: "x64"}, {OS: "windows", Arch: "aarch64"}}
 	for _, meta := range initialCandidates {
@@ -52,6 +54,25 @@ func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, p
 		perPlatform, err := provider.Parallel(ctx, len(platforms), jobs)
 		if err != nil {
 			return nil, fmt.Errorf("discover %s: %w", meta.name, err)
+		}
+		// Ungated: upstream sha256 works with every released client and
+		// upgrades groovy/spring-boot-cli artifacts that mirror hosts cannot
+		// self-verify.
+		client := &http.Client{Timeout: 120 * time.Second}
+		for _, found := range perPlatform {
+			if err := provider.AttachUpstreamSHA256(ctx, client, provider.UpstreamApacheBase, provider.UpstreamCentralBase, found); err != nil {
+				return nil, fmt.Errorf("upstream sha256 for %s: %w", meta.name, err)
+			}
+		}
+		if apacheSHA512 && provider.IsApacheCandidate(meta.name) {
+			// Opt-in: sha512 entries are rejected by jkv clients older than
+			// the release that introduced checksum algorithms, so this stays
+			// off until min_client_version pacing allows the flip.
+			for _, found := range perPlatform {
+				if err := provider.AttachApacheSHA512(ctx, client, provider.UpstreamApacheBase, found); err != nil {
+					return nil, fmt.Errorf("apache sha512 for %s: %w", meta.name, err)
+				}
+			}
 		}
 		for _, found := range perPlatform {
 			for _, item := range found {
@@ -77,7 +98,11 @@ func assembleWith(ctx context.Context, discover discoverFunc, sequence uint64, p
 				for _, item := range artifacts {
 					artifact := snapshot.Artifact{ArtifactID: artifactID(item), ArchiveType: item.ArchiveType, Platforms: []snapshot.Platform{{OS: item.Platform.OS, Arch: item.Platform.Arch}}, URL: item.URL}
 					if item.Checksum != nil {
-						artifact.Checksum = &snapshot.Checksum{Algorithm: "sha256", Value: item.Checksum.Value, Source: item.Checksum.Source, SourceURL: item.Checksum.SourceURL}
+						algorithm := item.Checksum.Algorithm
+						if algorithm == "" {
+							algorithm = "sha256"
+						}
+						artifact.Checksum = &snapshot.Checksum{Algorithm: algorithm, Value: item.Checksum.Value, Source: item.Checksum.Source, SourceURL: item.Checksum.SourceURL}
 					}
 					release.Artifacts = append(release.Artifacts, artifact)
 				}
@@ -143,7 +168,13 @@ func runAssemble(args []string, stdout, stderr io.Writer) int {
 		fmt.Fprintln(stderr, "assemble: sequence must be positive")
 		return 2
 	}
-	out, err := assemble(context.Background(), sequence, args[2], args[3])
+	apacheSHA512 := false
+	for _, arg := range args[:max(1, len(args)-4)] {
+		if arg == "--apache-sha512" {
+			apacheSHA512 = true
+		}
+	}
+	out, err := assemble(context.Background(), sequence, args[2], args[3], apacheSHA512)
 	if err != nil {
 		fmt.Fprintf(stderr, "assemble: %v\n", err)
 		return 1

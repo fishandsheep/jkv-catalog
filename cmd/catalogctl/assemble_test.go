@@ -29,7 +29,7 @@ func defaultVendorOf(candidate string) string {
 
 func TestAssembleWithKeepsCandidateHomeEnv(t *testing.T) {
 	discover := func(candidate string) (provider.Discoverer, bool) { return stubDiscoverer{candidate: candidate}, true }
-	out, err := assembleWith(context.Background(), discover, 1, "2026-12-09T00:00:00Z", "0123456789012345678901234567890123456789")
+	out, err := assembleWith(context.Background(), discover, 1, "2026-12-09T00:00:00Z", "0123456789012345678901234567890123456789", false)
 	if err != nil {
 		t.Fatalf("assembleWith: %v", err)
 	}
