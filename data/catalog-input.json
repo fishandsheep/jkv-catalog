@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sequence": 26,
-  "published_at": "2026-12-09T01:04:41Z",
-  "source_commit": "6cc18ed9c0f4b5a89e88c3ef9e2e5077d9c26937",
+  "sequence": 27,
+  "published_at": "2026-12-14T08:37:23Z",
+  "source_commit": "74b7383078f6165454809550ca4e264926f8393d",
   "min_client_version": "0.0.5",
   "candidates": [
     {
@@ -993,12 +993,12 @@
           "display_name": "Apache",
           "releases": [
             {
-              "version": "3.10.2",
-              "selector": "3.10.2",
+              "version": "3.10.3",
+              "selector": "3.10.3",
               "support_tier": "core",
               "artifacts": [
                 {
-                  "artifact_id": "maven-apache-3.10.2-linux-x64",
+                  "artifact_id": "maven-apache-3.10.3-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -1006,16 +1006,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "value": "7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "maven-apache-3.10.2-linux-aarch64",
+                  "artifact_id": "maven-apache-3.10.3-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -1023,16 +1023,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "value": "7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "maven-apache-3.10.2-darwin-x64",
+                  "artifact_id": "maven-apache-3.10.3-darwin-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -1040,16 +1040,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "value": "7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "maven-apache-3.10.2-darwin-aarch64",
+                  "artifact_id": "maven-apache-3.10.3-darwin-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -1057,16 +1057,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119",
+                    "value": "7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "maven-apache-3.10.2-windows-x64",
+                  "artifact_id": "maven-apache-3.10.3-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -1074,16 +1074,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+                    "value": "008350813d96c3c8acfb9aab794f4ee6604d6834a48b313201a4dbd37836b65b1a116dd1f70a6352155fd9cde0296574beb00ee74e9d3484ecd233932d298fe9",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip.sha512"
                   }
                 },
                 {
-                  "artifact_id": "maven-apache-3.10.2-windows-aarch64",
+                  "artifact_id": "maven-apache-3.10.3-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -1091,12 +1091,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+                  "url": "https://mirrors.aliyun.com/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+                    "value": "008350813d96c3c8acfb9aab794f4ee6604d6834a48b313201a4dbd37836b65b1a116dd1f70a6352155fd9cde0296574beb00ee74e9d3484ecd233932d298fe9",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip.sha512"
                   }
                 }
               ]
@@ -1226,6 +1226,115 @@
           "name": "gradle",
           "display_name": "Gradle",
           "releases": [
+            {
+              "version": "9.9.4",
+              "selector": "9.9.4",
+              "support_tier": "core",
+              "artifacts": [
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-linux-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-linux-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-darwin-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-darwin-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-windows-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-9.9.4-windows-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.4-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip.sha256"
+                  }
+                }
+              ]
+            },
             {
               "version": "9.9.3",
               "selector": "9.9.3",
@@ -3511,6 +3620,115 @@
                     "value": "8fad3d78296ca518113f3d29016617c7f9367dc005f932bd9d93bf45ba46072b",
                     "source": "upstream",
                     "source_url": "https://services.gradle.org/distributions/gradle-9.0.0-bin.zip.sha256"
+                  }
+                }
+              ]
+            },
+            {
+              "version": "8.14.9",
+              "selector": "8.14.9",
+              "support_tier": "core",
+              "artifacts": [
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-linux-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-linux-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "linux",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-darwin-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-darwin-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "darwin",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-windows-x64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "x64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
+                  }
+                },
+                {
+                  "artifact_id": "gradle-gradle-8.14.9-windows-aarch64",
+                  "archive_type": "zip",
+                  "platforms": [
+                    {
+                      "os": "windows",
+                      "arch": "aarch64"
+                    }
+                  ],
+                  "url": "https://mirrors.cloud.tencent.com/gradle/gradle-8.14.9-bin.zip",
+                  "checksum": {
+                    "algorithm": "sha256",
+                    "value": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+                    "source": "upstream",
+                    "source_url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip.sha256"
                   }
                 }
               ]
@@ -21892,12 +22110,12 @@
               ]
             },
             {
-              "version": "10.1.62",
-              "selector": "10.1.62",
+              "version": "10.1.63",
+              "selector": "10.1.63",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-linux-x64",
+                  "artifact_id": "tomcat-apache-10.1.63-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -21905,16 +22123,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "value": "389f995f6b4abd81a5862b11ab3f239dcd22a158cd62ef97020aed6b1d6780a286f451a75db955d75495185217151373234970ddaf0de91ab3ed29cb0ded3ec3",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-linux-aarch64",
+                  "artifact_id": "tomcat-apache-10.1.63-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -21922,16 +22140,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "value": "389f995f6b4abd81a5862b11ab3f239dcd22a158cd62ef97020aed6b1d6780a286f451a75db955d75495185217151373234970ddaf0de91ab3ed29cb0ded3ec3",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-darwin-x64",
+                  "artifact_id": "tomcat-apache-10.1.63-darwin-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -21939,16 +22157,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "value": "389f995f6b4abd81a5862b11ab3f239dcd22a158cd62ef97020aed6b1d6780a286f451a75db955d75495185217151373234970ddaf0de91ab3ed29cb0ded3ec3",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-darwin-aarch64",
+                  "artifact_id": "tomcat-apache-10.1.63-darwin-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -21956,16 +22174,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "ca776bf4045d3eadc2ede1b9bb2c33fc52ce1d102b63ca635ec6c0e515140027c6be7a15b2c1e1d8d8692aeaf25a72de99ca0f14135c3e1d163eedaf3dac5a54",
+                    "value": "389f995f6b4abd81a5862b11ab3f239dcd22a158cd62ef97020aed6b1d6780a286f451a75db955d75495185217151373234970ddaf0de91ab3ed29cb0ded3ec3",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-windows-x64",
+                  "artifact_id": "tomcat-apache-10.1.63-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21973,16 +22191,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "43198b4bd591a681b9effb7795de3f7b07ecc2b2d8c0158a1f8bcf0182bda4f6ca566c61e49371d81d6dcc73b518e18aaa711d5498b05fcc617659e45d96db1e",
+                    "value": "7861550290421060d7098f339d747400d79816c29a49f54a6545380891b1f8e33080f2762fa680f92fc3d10ee72093b2e0d0392ca2bf1bd65afc657b692a517c",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.zip.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.62-windows-aarch64",
+                  "artifact_id": "tomcat-apache-10.1.63-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21990,23 +22208,23 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "43198b4bd591a681b9effb7795de3f7b07ecc2b2d8c0158a1f8bcf0182bda4f6ca566c61e49371d81d6dcc73b518e18aaa711d5498b05fcc617659e45d96db1e",
+                    "value": "7861550290421060d7098f339d747400d79816c29a49f54a6545380891b1f8e33080f2762fa680f92fc3d10ee72093b2e0d0392ca2bf1bd65afc657b692a517c",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.62/bin/apache-tomcat-10.1.62.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.zip.sha512"
                   }
                 }
               ]
             },
             {
-              "version": "10.1.61",
-              "selector": "10.1.61",
+              "version": "9.0.125",
+              "selector": "9.0.125",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-linux-x64",
+                  "artifact_id": "tomcat-apache-9.0.125-linux-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -22014,16 +22232,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "value": "8ade0e83353f9b96ba3780c03c74f3f077b09602e3c3a2071f8e64214a55434a4374e6457443a9a84d8d8427fa184cd956383c7003aae0562839d7994e785f31",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-linux-aarch64",
+                  "artifact_id": "tomcat-apache-9.0.125-linux-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -22031,16 +22249,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "value": "8ade0e83353f9b96ba3780c03c74f3f077b09602e3c3a2071f8e64214a55434a4374e6457443a9a84d8d8427fa184cd956383c7003aae0562839d7994e785f31",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-darwin-x64",
+                  "artifact_id": "tomcat-apache-9.0.125-darwin-x64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -22048,16 +22266,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "value": "8ade0e83353f9b96ba3780c03c74f3f077b09602e3c3a2071f8e64214a55434a4374e6457443a9a84d8d8427fa184cd956383c7003aae0562839d7994e785f31",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-darwin-aarch64",
+                  "artifact_id": "tomcat-apache-9.0.125-darwin-aarch64",
                   "archive_type": "tar.gz",
                   "platforms": [
                     {
@@ -22065,16 +22283,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "35120a2b1182bac3d55438fbec0dc581d03b0f1c16ce692a930f3bb6a1097cf896b94b389152257071a87cb2928ac8c15f1bad08387c14acc7c17dbc1bb598fb",
+                    "value": "8ade0e83353f9b96ba3780c03c74f3f077b09602e3c3a2071f8e64214a55434a4374e6457443a9a84d8d8427fa184cd956383c7003aae0562839d7994e785f31",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-windows-x64",
+                  "artifact_id": "tomcat-apache-9.0.125-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -22082,16 +22300,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "018fca94e41e75ac74891a55894bd94f662bc838ad92a443937c169c0b1dc5617b69ceffb4e1c9f0648c4d9e5b1da7cb5f06c3ff6daab7e305fffc955f607ed4",
+                    "value": "8d7c92305f609c6d6fc2af15bcb9835c95d442706033db3ae9763c423c2224f2ab0a54ca55c2a6fe848c40cc651632be134e03cfbb9ac03edc814a8f4dff1843",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.zip.sha512"
                   }
                 },
                 {
-                  "artifact_id": "tomcat-apache-10.1.61-windows-aarch64",
+                  "artifact_id": "tomcat-apache-9.0.125-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -22099,12 +22317,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip",
+                  "url": "https://mirrors.aliyun.com/apache/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.zip",
                   "checksum": {
                     "algorithm": "sha512",
-                    "value": "018fca94e41e75ac74891a55894bd94f662bc838ad92a443937c169c0b1dc5617b69ceffb4e1c9f0648c4d9e5b1da7cb5f06c3ff6daab7e305fffc955f607ed4",
+                    "value": "8d7c92305f609c6d6fc2af15bcb9835c95d442706033db3ae9763c423c2224f2ab0a54ca55c2a6fe848c40cc651632be134e03cfbb9ac03edc814a8f4dff1843",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.zip.sha512"
+                    "source_url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.zip.sha512"
                   }
                 }
               ]
