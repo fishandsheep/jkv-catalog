@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sequence": 28,
-  "published_at": "2026-12-20T22:28:08Z",
-  "source_commit": "24cbfe12c54db466767d428823d2540efcb8e298",
+  "sequence": 29,
+  "published_at": "2026-12-27T22:54:30Z",
+  "source_commit": "50b2791727d94cb47624c4ff6558a670455f9f0f",
   "min_client_version": "0.0.5",
   "candidates": [
     {
@@ -21315,12 +21315,12 @@
           "display_name": "Apache",
           "releases": [
             {
-              "version": "6.0.1",
-              "selector": "6.0.1",
+              "version": "6.0.2",
+              "selector": "6.0.2",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "groovy-apache-6.0.1-linux-x64",
+                  "artifact_id": "groovy-apache-6.0.2-linux-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21328,16 +21328,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-6.0.1-linux-aarch64",
+                  "artifact_id": "groovy-apache-6.0.2-linux-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21345,16 +21345,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-6.0.1-darwin-x64",
+                  "artifact_id": "groovy-apache-6.0.2-darwin-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21362,16 +21362,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-6.0.1-darwin-aarch64",
+                  "artifact_id": "groovy-apache-6.0.2-darwin-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21379,16 +21379,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-6.0.1-windows-x64",
+                  "artifact_id": "groovy-apache-6.0.2-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21396,16 +21396,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-6.0.1-windows-aarch64",
+                  "artifact_id": "groovy-apache-6.0.2-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21413,23 +21413,23 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+                    "value": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256"
                   }
                 }
               ]
             },
             {
-              "version": "5.1.4",
-              "selector": "5.1.4",
+              "version": "5.1.5",
+              "selector": "5.1.5",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "groovy-apache-5.1.4-linux-x64",
+                  "artifact_id": "groovy-apache-5.1.5-linux-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21437,16 +21437,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-5.1.4-linux-aarch64",
+                  "artifact_id": "groovy-apache-5.1.5-linux-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21454,16 +21454,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-5.1.4-darwin-x64",
+                  "artifact_id": "groovy-apache-5.1.5-darwin-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21471,16 +21471,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-5.1.4-darwin-aarch64",
+                  "artifact_id": "groovy-apache-5.1.5-darwin-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21488,16 +21488,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-5.1.4-windows-x64",
+                  "artifact_id": "groovy-apache-5.1.5-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21505,16 +21505,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-5.1.4-windows-aarch64",
+                  "artifact_id": "groovy-apache-5.1.5-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21522,23 +21522,23 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+                    "value": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip.sha256"
                   }
                 }
               ]
             },
             {
-              "version": "4.0.33",
-              "selector": "4.0.33",
+              "version": "4.0.34",
+              "selector": "4.0.34",
               "support_tier": "beta",
               "artifacts": [
                 {
-                  "artifact_id": "groovy-apache-4.0.33-linux-x64",
+                  "artifact_id": "groovy-apache-4.0.34-linux-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21546,16 +21546,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-4.0.33-linux-aarch64",
+                  "artifact_id": "groovy-apache-4.0.34-linux-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21563,16 +21563,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-4.0.33-darwin-x64",
+                  "artifact_id": "groovy-apache-4.0.34-darwin-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21580,16 +21580,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-4.0.33-darwin-aarch64",
+                  "artifact_id": "groovy-apache-4.0.34-darwin-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21597,16 +21597,16 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-4.0.33-windows-x64",
+                  "artifact_id": "groovy-apache-4.0.34-windows-x64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21614,16 +21614,16 @@
                       "arch": "x64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 },
                 {
-                  "artifact_id": "groovy-apache-4.0.33-windows-aarch64",
+                  "artifact_id": "groovy-apache-4.0.34-windows-aarch64",
                   "archive_type": "zip",
                   "platforms": [
                     {
@@ -21631,121 +21631,12 @@
                       "arch": "aarch64"
                     }
                   ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip",
+                  "url": "https://mirrors.aliyun.com/apache/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip",
                   "checksum": {
                     "algorithm": "sha256",
-                    "value": "395a69a81d5e9915d360d630663c1d98534c9dec134cb267798e49370855d93d",
+                    "value": "38c7fd08165b8e9fd756ce6301813de1a99b06dff32086fb55a56eb72c7472fa",
                     "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/4.0.33/distribution/apache-groovy-binary-4.0.33.zip.sha256"
-                  }
-                }
-              ]
-            },
-            {
-              "version": "3.0.25",
-              "selector": "3.0.25",
-              "support_tier": "beta",
-              "artifacts": [
-                {
-                  "artifact_id": "groovy-apache-3.0.25-linux-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
-                  }
-                },
-                {
-                  "artifact_id": "groovy-apache-3.0.25-linux-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "linux",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
-                  }
-                },
-                {
-                  "artifact_id": "groovy-apache-3.0.25-darwin-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
-                  }
-                },
-                {
-                  "artifact_id": "groovy-apache-3.0.25-darwin-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "darwin",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
-                  }
-                },
-                {
-                  "artifact_id": "groovy-apache-3.0.25-windows-x64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "x64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
-                  }
-                },
-                {
-                  "artifact_id": "groovy-apache-3.0.25-windows-aarch64",
-                  "archive_type": "zip",
-                  "platforms": [
-                    {
-                      "os": "windows",
-                      "arch": "aarch64"
-                    }
-                  ],
-                  "url": "https://mirrors.aliyun.com/apache/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip",
-                  "checksum": {
-                    "algorithm": "sha256",
-                    "value": "5742f2a0873a699d7bd72f748626837c44beed576026c342ab6d4d12143e2124",
-                    "source": "upstream",
-                    "source_url": "https://archive.apache.org/dist/groovy/3.0.25/distribution/apache-groovy-binary-3.0.25.zip.sha256"
+                    "source_url": "https://archive.apache.org/dist/groovy/4.0.34/distribution/apache-groovy-binary-4.0.34.zip.sha256"
                   }
                 }
               ]
